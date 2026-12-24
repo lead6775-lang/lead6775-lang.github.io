@@ -51,7 +51,7 @@
 
   고른 것: 1번 한약방 약장.
   - 바탕: 처마의 깊은 솔잎빛(#16301F~#1C3B2B)과 짙은 띠(#183324), 약장 앞판의 한지빛(#F3EDDF)과 라벨 종이(#FCF8EF)
-  - 얹는 법: 안내는 모두 놋쇠빛(#B68436) 이중 실선을 두른 한지 라벨판(plate)으로 얹고, 번호는 놋쇠 번호판(01~06)처럼 제목 옆에 작게 박는다
+  - 얹는 법: 안내는 모두 놋쇠빛(#B68436) 이중 실선을 두른 한지 라벨판(plate)으로 얹고, 번호는 놋쇠 번호판(01~07)처럼 제목 옆에 작게 박는다
   - 활자: 제목과 숫자는 Hahmlet(명조), 읽는 글과 버튼은 Pretendard. 어르신 눈에도 또렷하도록 본문 16~17px, 버튼 48px 이상
   - 사진: 실제 제품·코치 사진만 사용, 모서리를 둥글게 다듬어 라벨판 위 사진첩처럼
 */
@@ -382,7 +382,20 @@ button{font:inherit;}
 .faq-a-inner p{margin:0; padding:0 34px 20px 34px; font-size:16.5px; line-height:1.8; color:var(--ink-soft);}
 @media (max-width:480px){ .faq-a-inner p{padding-left:30px; padding-right:8px;} }
 
-/* ---------- 06 오시는 길 ---------- */
+/* ---------- 06 유튜브 건강 채널 ---------- */
+.yt-grid{display:grid; grid-template-columns:minmax(0,1fr); gap:18px;}
+@media (min-width:760px){ .yt-grid{grid-template-columns:repeat(2, minmax(0,1fr)); gap:22px;} }
+.yt-card{display:flex; flex-direction:column; gap:12px; padding:24px 20px 22px;}
+@media (min-width:860px){ .yt-card{padding:28px 26px 26px;} }
+.yt-top{display:flex; align-items:center; gap:12px;}
+.yt-mark{flex:0 0 auto; width:44px; height:44px; color:var(--gold);}
+.yt-titles{min-width:0;}
+.yt-handle{margin:0 0 1px; font-size:14px; font-weight:700; line-height:1.4; letter-spacing:.01em; color:var(--gold-ink);}
+.yt-name{margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:22px; font-weight:700; line-height:1.4; letter-spacing:-0.01em; color:var(--ink);}
+.yt-desc{margin:0; font-size:16.5px; line-height:1.7; color:var(--ink-soft);}
+.yt-btn{margin-top:auto;}
+
+/* ---------- 07 오시는 길 ---------- */
 .visit-card{
   display:grid; grid-template-columns:minmax(0,1fr); gap:20px;
   background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
@@ -772,11 +785,47 @@ button{font:inherit;}
     </div>
   </section>
 
-  <!-- 06 오시는 길 -->
+  <!-- 06 유튜브 건강 채널 -->
+  <section class="section" aria-labelledby="yt-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="yt-title"><span class="sec-no" aria-hidden="true">06</span>유튜브 건강 채널</h2>
+        <p class="sec-sub">영상으로도 건강 습관을 이어가세요. 두 채널에서 짧고 쉬운 건강 이야기를 만나 보실 수 있어요.</p>
+      </div>
+
+      <div class="yt-grid">
+        <article class="plate yt-card">
+          <div class="yt-top">
+            <svg class="yt-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12 9.6 15.6Z"/></svg>
+            <div class="yt-titles">
+              <p class="yt-handle">@1그램의배신</p>
+              <h3 class="yt-name">1그램의 배신</h3>
+            </div>
+          </div>
+          <p class="yt-desc">매일 아침 7시 · 1분 건강 식습관 시트콤 쇼츠</p>
+          <a class="btn btn-pine btn-block yt-btn" href="https://www.youtube.com/@1그램의배신" target="_blank" rel="noopener"><span>1그램의 배신 보러가기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></span></a>
+        </article>
+
+        <article class="plate yt-card">
+          <div class="yt-top">
+            <svg class="yt-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12 9.6 15.6Z"/></svg>
+            <div class="yt-titles">
+              <p class="yt-handle">@관절만능인</p>
+              <h3 class="yt-name">땃두릅관절연구소</h3>
+            </div>
+          </div>
+          <p class="yt-desc">이영란 건강코치의 운동 시범 · 생활 건강 쇼츠</p>
+          <a class="btn btn-pine btn-block yt-btn" href="https://www.youtube.com/@관절만능인" target="_blank" rel="noopener"><span>관절연구소 보러가기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 오시는 길 -->
   <section class="section" aria-labelledby="visit-title" style="padding-top:0;">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="visit-title"><span class="sec-no" aria-hidden="true">06</span>오시는 길 &amp; 매장 안내</h2>
+        <h2 id="visit-title"><span class="sec-no" aria-hidden="true">07</span>오시는 길 &amp; 매장 안내</h2>
         <p class="sec-sub">직접 만나 상담하고 싶으실 때 편하게 오세요.</p>
       </div>
 
