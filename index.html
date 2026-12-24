@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="이영란 건강코치가 안내하는 땃두릅 엔:오 전용 쇼핑몰입니다. 5일 체험분 15포 26,000원부터, 패치 20매 포함 38,000원 구성, 실사 사진으로 보는 섭취 루틴, 본품 구성과 매장 방문 상담 안내까지 확인하세요.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#16301F">
+
+<!-- Open Graph / SNS 공유 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="만능인 건강코치 · 땃두릅 엔:오">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="만능인 건강코치 · 땃두릅 엔:오 쇼핑몰">
+<meta property="og:description" content="이영란 건강코치가 안내하는 땃두릅 엔:오 전용관. 5일 체험분 15포 26,000원부터, 패치 포함 38,000원 구성, 실사 사진 섭취 루틴과 본품 구성 상담까지 한곳에서 확인하세요.">
+<meta property="og:url" content="https://lead6775-lang.github.io/">
+<!-- 향후 개인 도메인 연결 시 og:url, og:image, twitter:image를 https://내도메인/... 으로 바꿔 주세요. -->
+<meta property="og:image" content="https://lead6775-lang.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="만능인 건강코치 · 땃두릅 엔:오 — 5일 체험 26,000원부터, 이영란 건강코치">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="만능인 건강코치 · 땃두릅 엔:오 쇼핑몰">
+<meta name="twitter:description" content="5일 체험분 15포 26,000원부터 · 패치 포함 38,000원 구성 · 이영란 건강코치가 안내합니다.">
+<meta name="twitter:image" content="https://lead6775-lang.github.io/og-image.jpg">
+
+<!-- 휴대폰 홈 화면에 추가 (PWA) -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="땃두릅 엔:오">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+
+<!-- 웹 폰트: 실패해도 시스템 폰트로 즉시 표시(display=swap) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&amp;family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+
+<title>만능인 건강코치 · 땃두릅 엔:오 쇼핑몰</title>
+<style>
+/*
+  세 가지 콘셉트:
+  1) 한옥 한약방 원목 약장 — 짙은 솔잎빛 서랍 앞판, 놋쇠 번호판과 한지 라벨, 이중 실선 테두리
+  2) 유리병 허브 티하우스 — 밝은 유리와 흰 라벨, 가느다란 식물 세밀화
+  3) 관절 건강 매거진 — 신문지빛 지면과 큰 명조 활자, 흑백 사진판
+
+  고른 것: 1번 한약방 약장.
+  - 바탕: 처마의 깊은 솔잎빛(#16301F~#1C3B2B)과 짙은 띠(#183324), 약장 앞판의 한지빛(#F3EDDF)과 라벨 종이(#FCF8EF)
+  - 얹는 법: 안내는 모두 놋쇠빛(#B68436) 이중 실선을 두른 한지 라벨판(plate)으로 얹고, 번호는 놋쇠 번호판(01~06)처럼 제목 옆에 작게 박는다
+  - 활자: 제목과 숫자는 Hahmlet(명조), 읽는 글과 버튼은 Pretendard. 어르신 눈에도 또렷하도록 본문 16~17px, 버튼 48px 이상
+  - 사진: 실제 제품·코치 사진만 사용, 모서리를 둥글게 다듬어 라벨판 위 사진첩처럼
+*/
+:root{
+  --bg:#F3EDDF; --paper:#FCF8EF; --paper-2:#F1E9D8;
+  --ink:#1F241F; --ink-soft:#3A4238; --muted:#5D6457;
+  --line:#D9CDB2; --line-strong:#C4B48F;
+  --pine:#1C3B2B; --pine-2:#27503A; --pine-ink:#F4EFE2;
+  --gold:#B68436; --gold-bright:#D9AE62; --gold-ink:#8C621F;
+  --gold-frame:rgba(182,132,54,.38); --gold-soft:#F0E2C3;
+  --pick-bg:#F6ECD6;
+  --band:#183324; --band-ink:#F4EFE2; --band-muted:#C6CFC1;
+  --disc-bg:#F0E2C3; --disc-ink:#1C3B2B;
+  --tag-gold-bg:#F0E2C3; --tag-gold-ink:#7A5720;
+  --bar-bg:rgba(252,248,239,.95);
+  --shadow:0 10px 28px rgba(38,30,14,.08);
+  --shadow-soft:0 2px 10px rgba(38,30,14,.06);
+  --radius:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0F1712; --paper:#18241C; --paper-2:#1F2E24;
+    --ink:#F1EDE0; --ink-soft:#D6D3C6; --muted:#A3AC9C;
+    --line:#2D3F33; --line-strong:#425A48;
+    --pine:#1F4A35; --pine-2:#2A6046; --pine-ink:#F4EFE2;
+    --gold:#D9AE62; --gold-bright:#E3BC74; --gold-ink:#E2BB74;
+    --gold-frame:rgba(217,174,98,.32); --gold-soft:#2C2617;
+    --pick-bg:#2A2415;
+    --band:#0C1711; --band-ink:#F1EDE0; --band-muted:#B8C2B4;
+    --disc-bg:#D9AE62; --disc-ink:#221A0B;
+    --tag-gold-bg:#2C2617; --tag-gold-ink:#E2BB74;
+    --bar-bg:rgba(24,36,28,.95);
+    --shadow:0 12px 30px rgba(0,0,0,.35);
+    --shadow-soft:0 2px 10px rgba(0,0,0,.3);
+  }
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; padding:0;
+  background:var(--bg); color:var(--ink);
+  font-family:Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size:17px; line-height:1.6;
+  -webkit-text-size-adjust:100%;
+  word-break:keep-all; overflow-wrap:anywhere;
+}
+img{max-width:100%; height:auto;}
+a{color:inherit;}
+button{font:inherit;}
+:focus-visible{outline:3px solid var(--gold-bright); outline-offset:2px;}
+.sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap;}
+.skip{position:absolute; left:12px; top:-60px; z-index:100; background:var(--paper); color:var(--ink); padding:10px 14px; border-radius:10px; border:1px solid var(--line); font-weight:700; text-decoration:none;}
+.skip:focus{top:12px;}
+
+.wrap{max-width:1020px; margin:0 auto; padding-left:18px; padding-right:18px;}
+.wrap.narrow{max-width:820px;}
+
+/* ---------- 버튼 ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  min-height:52px; padding:10px 22px; border-radius:12px;
+  font-size:17px; font-weight:700; line-height:1.3; text-align:center; text-decoration:none;
+  border:1.5px solid transparent; cursor:pointer;
+  transition:background .2s ease, transform .12s ease, box-shadow .2s ease, border-color .2s ease;
+  word-break:keep-all;
+}
+.btn .ico{flex:0 0 auto;}
+.btn:active{transform:translateY(1px) scale(.995);}
+.btn-block{width:100%;}
+.btn-pine{background:var(--pine); color:var(--pine-ink); box-shadow:0 6px 16px rgba(28,59,43,.22);}
+.btn-pine:hover{background:var(--pine-2);}
+.btn-gold{background:var(--gold-bright); color:#221A0B; box-shadow:0 6px 18px rgba(0,0,0,.2);}
+.btn-gold:hover{filter:brightness(1.05);}
+.btn-line{background:transparent; color:var(--ink); border-color:var(--line-strong);}
+.btn-line:hover{background:var(--paper-2);}
+.btn-ghost{background:rgba(255,255,255,.05); color:var(--pine-ink); border-color:rgba(244,239,226,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.btn-band{flex:1 1 0; background:rgba(244,239,226,.06); color:var(--band-ink); border-color:rgba(217,174,98,.42); min-height:48px; font-size:16px;}
+.btn-band:hover{background:rgba(244,239,226,.13);}
+.ico{width:18px; height:18px;}
+
+/* ---------- 히어로 ---------- */
+.hero{
+  position:relative; overflow:hidden; color:var(--pine-ink);
+  background:
+    radial-gradient(120% 95% at 86% 6%, #2E5C43 0%, rgba(46,92,67,0) 56%),
+    linear-gradient(160deg, #16301F 0%, #1C3B2B 58%, #12271B 100%);
+}
+.hero-leaves{position:absolute; right:-64px; bottom:-80px; width:min(78vw,430px); height:auto; color:#D9AE62; opacity:.17; pointer-events:none;}
+.hero-inner{
+  position:relative; z-index:1;
+  display:grid; grid-template-columns:114px minmax(0,1fr);
+  grid-template-areas:"portrait id" "copy copy";
+  column-gap:16px; row-gap:22px;
+  padding-top:30px; padding-bottom:40px;
+}
+.hero-portrait{
+  grid-area:portrait; margin:0; width:114px; aspect-ratio:2 / 3;
+  border-radius:999px 999px 10px 10px; overflow:hidden;
+  border:1.5px solid rgba(217,174,98,.78);
+  background:#0E1F16; box-shadow:0 10px 26px rgba(0,0,0,.35);
+}
+.hero-portrait img{width:100%; height:100%; object-fit:cover; object-position:50% 50%; display:block;}
+.hero-id{grid-area:id; align-self:center; min-width:0;}
+.hero-brand{margin:0 0 4px; font-size:14.5px; font-weight:700; color:#D9AE62; letter-spacing:.01em; line-height:1.45;}
+.hero-coach{margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:24px; font-weight:700; line-height:1.25; color:#F6F1E4;}
+.hero-role{margin:5px 0 0; font-size:14px; line-height:1.55; color:#C9D2C4;}
+.hero-copy{grid-area:copy; min-width:0;}
+.hero h1{
+  margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-weight:700;
+  font-size:clamp(29px, 8.2vw, 46px); line-height:1.32; letter-spacing:-0.02em;
+  color:#F6F1E4; text-wrap:balance;
+}
+.hero h1 .hl{color:#D9AE62; white-space:nowrap;}
+.hero-sub{margin:14px 0 0; font-size:17px; line-height:1.72; color:#D3DACD; max-width:34em;}
+.hero-cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px;}
+.hero-cta .btn{flex:1 1 210px;}
+.hero-note{margin:13px 0 0; font-size:14.5px; color:#BFC8B6;}
+
+@media (min-width:860px){
+  .hero-inner{
+    grid-template-columns:minmax(0,1fr) 286px;
+    grid-template-areas:"copy portrait" "copy id";
+    column-gap:60px; padding-top:58px; padding-bottom:66px;
+  }
+  .hero-portrait{width:286px; align-self:end; border-width:2px;}
+  .hero-id{align-self:start; text-align:center; margin-top:14px;}
+  .hero-brand{font-size:15px;}
+  .hero-coach{font-size:27px;}
+  .hero-role{font-size:15px;}
+  .hero-copy{align-self:center;}
+  .hero-sub{font-size:18px;}
+  .hero-cta .btn{flex:0 0 auto; min-width:210px;}
+  .hero-leaves{width:500px; right:-70px; bottom:-140px; opacity:.2;}
+}
+
+/* ---------- 공통 섹션 ---------- */
+.section{padding-top:48px; padding-bottom:48px;}
+@media (min-width:860px){ .section{padding-top:64px; padding-bottom:64px;} }
+.sec-head{margin-bottom:22px;}
+.sec-head h2{
+  margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-weight:700;
+  font-size:clamp(24px, 6.2vw, 34px); line-height:1.34; letter-spacing:-0.02em; color:var(--ink);
+}
+.sec-no{
+  display:inline-block; vertical-align:middle; position:relative; top:-3px;
+  margin-right:10px; padding:2px 7px 3px;
+  font-size:0.48em; font-weight:700; letter-spacing:.04em; line-height:1.3;
+  color:var(--gold-ink); border:1.5px solid var(--gold-frame); border-radius:7px;
+  background:var(--paper);
+}
+.sec-sub{margin:10px 0 0; font-size:16.5px; line-height:1.7; color:var(--muted); max-width:44em;}
+
+/* 라벨판 */
+.plate{
+  position:relative; background:var(--paper); border:1px solid var(--line);
+  border-radius:var(--radius); padding:24px 20px; box-shadow:var(--shadow);
+}
+.plate::before{
+  content:""; position:absolute; inset:6px; border:1px solid var(--gold-frame);
+  border-radius:11px; pointer-events:none;
+}
+.plate > *{position:relative;}
+@media (min-width:860px){ .plate{padding:30px 28px;} .plate::before{inset:8px; border-radius:12px;} }
+.plate-title{
+  margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:22px; font-weight:700; line-height:1.4;
+  letter-spacing:-0.01em; color:var(--ink);
+}
+.plate-title small{font-family:Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; font-size:13.5px; font-weight:600; color:var(--muted); margin-left:6px; letter-spacing:0;}
+
+/* ---------- 01 체험 특가 ---------- */
+.offers{display:grid; grid-template-columns:minmax(0,1fr); gap:18px;}
+@media (min-width:760px){ .offers{grid-template-columns:repeat(2, minmax(0,1fr)); gap:22px;} }
+.offer{
+  position:relative; display:flex; flex-direction:column; gap:13px;
+  background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 22px 22px; box-shadow:var(--shadow);
+}
+.offer::before{
+  content:""; position:absolute; inset:6px; border:1px solid var(--gold-frame);
+  border-radius:11px; pointer-events:none;
+}
+.offer > *{position:relative;}
+@media (min-width:760px){ .offer{padding:30px 26px 24px;} }
+.offer-tag{
+  align-self:flex-start; display:inline-block; padding:6px 12px; border-radius:999px;
+  font-size:13.5px; font-weight:700; line-height:1.4; letter-spacing:.01em;
+}
+.tag-pine{background:var(--pine); color:var(--pine-ink);}
+.tag-gold{background:var(--tag-gold-bg); color:var(--tag-gold-ink); border:1px solid var(--gold-frame);}
+.offer h3{margin:2px 0 0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:21px; font-weight:700; line-height:1.5; letter-spacing:-0.01em; color:var(--ink);}
+.offer h3 .plus{color:var(--gold); font-weight:700;}
+.includes{list-style:none; margin:0; padding:0; display:grid; gap:7px;}
+.includes li{display:flex; align-items:flex-start; gap:8px; font-size:16px; line-height:1.6; color:var(--ink-soft);}
+.includes .ico{width:17px; height:17px; margin-top:4px; color:var(--gold); flex:0 0 auto;}
+.price-block{margin-top:4px; padding-top:14px; border-top:1px dashed var(--line-strong);}
+.was{margin:0; font-size:15.5px; color:var(--muted);}
+.was s{text-decoration-thickness:1.5px;}
+.now-row{margin:2px 0 0; display:flex; flex-wrap:wrap; align-items:center; gap:10px;}
+.now{font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:clamp(36px, 9.4vw, 44px); font-weight:700; line-height:1.15; letter-spacing:-0.02em; color:var(--gold-ink);}
+.disc{display:inline-block; padding:4px 10px; border-radius:8px; background:var(--disc-bg); color:var(--disc-ink); font-size:14px; font-weight:800; line-height:1.4; white-space:nowrap;}
+.ship{list-style:none; margin:0; padding:0; display:grid; gap:5px;}
+.ship li{position:relative; padding-left:15px; font-size:15px; line-height:1.6; color:var(--muted);}
+.ship li::before{content:""; position:absolute; left:2px; top:.66em; width:6px; height:6px; border-radius:50%; background:var(--gold);}
+.offer .btn-block{margin-top:auto;}
+.btn-note{margin:-4px 0 0; text-align:center; font-size:13.5px; color:var(--muted);}
+
+/* ---------- 02 섭취 루틴 (짙은 띠) ---------- */
+.band{
+  background:var(--band); color:var(--band-ink);
+  padding-top:48px; padding-bottom:52px;
+  border-top:1px solid var(--gold-frame); border-bottom:1px solid var(--gold-frame);
+}
+@media (min-width:860px){ .band{padding-top:64px; padding-bottom:68px;} }
+.band .sec-head h2{color:var(--band-ink);}
+.band .sec-no{background:transparent; color:var(--gold-bright); border-color:rgba(217,174,98,.48);}
+.band .sec-sub{color:var(--band-muted);}
+.gal{display:grid; grid-template-columns:minmax(0,1fr); gap:22px;}
+@media (min-width:840px){
+  .gal{grid-template-columns:minmax(0,360px) minmax(0,1fr); gap:44px; align-items:start;}
+}
+.gal-stage{
+  position:relative; width:100%; max-width:430px; margin:0 auto;
+  aspect-ratio:3 / 4; border-radius:18px; overflow:hidden;
+  background:#0E1A13; border:1px solid rgba(217,174,98,.38);
+  box-shadow:0 18px 38px rgba(0,0,0,.38);
+  touch-action:pan-y; user-select:none;
+}
+.gal-stage img{width:100%; height:100%; object-fit:cover; display:block;}
+.gal-stage.swap img{animation:galIn .34s ease both;}
+@keyframes galIn{from{opacity:.25; transform:scale(1.025);} to{opacity:1; transform:none;}}
+.gal-count{
+  position:absolute; left:12px; bottom:12px;
+  display:inline-flex; align-items:baseline; gap:4px;
+  padding:5px 12px; border-radius:999px;
+  background:rgba(12,24,17,.82); color:#F4EFE2;
+  border:1px solid rgba(217,174,98,.45);
+  font-size:14px; line-height:1.4; letter-spacing:.03em;
+}
+.gal-count b{font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:17px; color:#D9AE62;}
+.gal-info{min-width:0;}
+.gal-step{margin:0; font-size:14.5px; font-weight:700; color:var(--gold-bright); letter-spacing:.02em; line-height:1.5;}
+.gal-info h3{margin:8px 0 0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:clamp(23px, 6vw, 28px); font-weight:700; line-height:1.38; letter-spacing:-0.01em; color:var(--band-ink);}
+.gal-desc{margin:10px 0 0; font-size:17px; line-height:1.78; color:var(--band-muted); min-height:3.6em;}
+.gal-thumbs{display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:8px; margin-top:20px;}
+.thumb{
+  position:relative; display:block; width:100%; aspect-ratio:3 / 4; padding:0;
+  border-radius:10px; overflow:hidden; border:2px solid transparent;
+  background:#0E1A13; cursor:pointer; opacity:.6;
+  transition:opacity .2s ease, border-color .2s ease, transform .15s ease;
+}
+.thumb img{width:100%; height:100%; object-fit:cover; display:block;}
+.thumb .t-no{
+  position:absolute; left:5px; top:5px; min-width:22px; height:22px; padding:0 4px;
+  display:grid; place-items:center; border-radius:7px;
+  background:rgba(12,24,17,.84); color:#F4EFE2; font-size:12.5px; font-weight:700; line-height:1;
+}
+.thumb:hover{opacity:.85;}
+.thumb.is-active{opacity:1; border-color:#D9AE62; transform:translateY(-2px);}
+.thumb.is-active .t-no{background:#D9AE62; color:#221A0B;}
+.thumb:active{transform:scale(.97);}
+.gal-nav{display:flex; gap:10px; margin-top:16px;}
+
+/* ---------- 03 본품 구성 ---------- */
+.ledger{width:100%; border-collapse:collapse; font-size:17px;}
+.ledger th, .ledger td{padding:15px 12px; text-align:left; vertical-align:middle; border-bottom:1px solid var(--line);}
+.ledger thead th{font-size:14px; font-weight:700; color:var(--muted); letter-spacing:.02em; padding-top:4px; padding-bottom:10px; border-bottom:1.5px solid var(--line-strong);}
+.ledger tbody th{font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:21px; font-weight:700; white-space:nowrap; color:var(--ink);}
+.ledger .l-price{font-size:18px; font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--ink);}
+.ledger .l-note{font-size:16px; line-height:1.6; color:var(--ink-soft);}
+.ledger tr.pick{background:var(--pick-bg);}
+.ledger tr.pick th{color:var(--gold-ink);}
+.ledger tbody tr:last-child th, .ledger tbody tr:last-child td{border-bottom:none;}
+@media (max-width:599px){
+  .ledger thead{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap;}
+  .ledger, .ledger tbody, .ledger tr, .ledger th, .ledger td{display:block;}
+  .ledger tr{display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:10px; padding:13px 2px; border-bottom:1px solid var(--line);}
+  .ledger tbody th{border:none; padding:0; font-size:20px;}
+  .ledger td{padding:0; border:none;}
+  .ledger .l-price{grid-column:2; grid-row:1; text-align:right; align-self:center; font-size:17.5px;}
+  .ledger .l-note{grid-column:1 / -1; grid-row:2; margin-top:3px; font-size:15px;}
+  .ledger tr.pick{padding-left:10px; padding-right:10px; border-radius:10px; border-bottom-color:transparent; margin-bottom:5px;}
+}
+.bulk-caution{margin:16px 0 0; font-size:15px; line-height:1.65; color:var(--muted);}
+.bulk-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;}
+.bulk-actions .btn{flex:1 1 250px;}
+
+/* ---------- 04 제품 정보 & 약속 ---------- */
+.info-grid{display:grid; grid-template-columns:minmax(0,1fr); gap:18px;}
+@media (min-width:880px){ .info-grid{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr); gap:22px; align-items:start;} }
+.facts{margin:14px 0 0;}
+.facts > div{display:grid; grid-template-columns:96px minmax(0,1fr); gap:12px; padding:11px 0; border-top:1px solid var(--line);}
+.facts > div:last-child{border-bottom:1px solid var(--line);}
+.facts dt{font-size:15px; font-weight:700; color:var(--muted); line-height:1.65;}
+.facts dd{margin:0; font-size:16.5px; line-height:1.68; color:var(--ink);}
+@media (max-width:520px){
+  .facts > div{grid-template-columns:minmax(0,1fr); gap:2px; padding:10px 0;}
+  .facts dt{font-size:14.5px;}
+  .facts dd{font-size:16px;}
+}
+.caution{margin:14px 0 0; font-size:14.5px; line-height:1.68; color:var(--muted);}
+.promise{list-style:none; margin:16px 0 0; padding:0; display:grid; gap:18px;}
+.promise li{display:grid; grid-template-columns:38px minmax(0,1fr); gap:10px; align-items:start;}
+.p-num{font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:32px; font-weight:700; line-height:1; color:var(--gold-ink); padding-top:1px;}
+.promise h4{margin:1px 0 4px; font-size:18px; font-weight:700; line-height:1.5; color:var(--ink);}
+.promise p{margin:0; font-size:16px; line-height:1.7; color:var(--ink-soft);}
+
+/* ---------- 05 자주 묻는 질문 ---------- */
+.faq-list{border-top:1px solid var(--line-strong);}
+.faq{border-bottom:1px solid var(--line);}
+.faq-h{margin:0; font-size:inherit;}
+.faq-q{
+  width:100%; min-height:60px; padding:16px 4px;
+  display:flex; align-items:center; gap:10px;
+  background:transparent; border:0; text-align:left; cursor:pointer;
+  font-size:17.5px; font-weight:700; line-height:1.5; color:var(--ink);
+  transition:color .2s ease;
+}
+.faq-q:hover{color:var(--gold-ink);}
+.q-mark{flex:0 0 auto; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:19px; font-weight:700; color:var(--gold-ink); line-height:1;}
+.q-text{flex:1 1 auto; min-width:0;}
+.q-icon{position:relative; flex:0 0 auto; width:20px; height:20px; margin-left:6px;}
+.q-icon::before, .q-icon::after{content:""; position:absolute; left:50%; top:50%; background:var(--gold-ink); border-radius:2px; transform:translate(-50%,-50%); transition:transform .25s ease, opacity .25s ease;}
+.q-icon::before{width:16px; height:2px;}
+.q-icon::after{width:2px; height:16px;}
+.faq-q[aria-expanded="true"] .q-icon::after{transform:translate(-50%,-50%) rotate(90deg); opacity:0;}
+.faq-a{overflow:hidden; max-height:0; transition:max-height .3s ease;}
+.faq-a-inner p{margin:0; padding:0 34px 20px 34px; font-size:16.5px; line-height:1.8; color:var(--ink-soft);}
+@media (max-width:480px){ .faq-a-inner p{padding-left:30px; padding-right:8px;} }
+
+/* ---------- 06 오시는 길 ---------- */
+.visit-card{
+  display:grid; grid-template-columns:minmax(0,1fr); gap:20px;
+  background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+  padding:24px 20px; box-shadow:var(--shadow);
+}
+@media (min-width:800px){ .visit-card{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr); gap:26px; padding:30px 28px; align-items:stretch;} }
+.visit-name{margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:20px; font-weight:700; line-height:1.45; color:var(--ink);}
+.visit-addr{margin:8px 0 0; font-size:18px; font-weight:700; line-height:1.6; color:var(--ink); letter-spacing:-0.01em; -webkit-user-select:text; user-select:text;}
+.visit-btns{display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;}
+.visit-btns .btn{flex:1 1 190px;}
+.visit-note{margin:14px 0 0; font-size:15px; line-height:1.68; color:var(--muted);}
+.visit-side{
+  display:flex; flex-direction:column; gap:6px;
+  background:var(--pine); color:var(--pine-ink);
+  border-radius:12px; padding:20px; border:1px solid var(--gold-frame);
+}
+.visit-side-label{margin:0; font-size:13.5px; font-weight:700; color:var(--gold-bright); letter-spacing:.02em;}
+.visit-side-title{margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:22px; font-weight:700; line-height:1.4;}
+.visit-side-desc{margin:2px 0 14px; font-size:15px; line-height:1.65; color:#D6DDD0;}
+.visit-side .btn{margin-top:auto;}
+
+/* ---------- 푸터 ---------- */
+.foot{background:var(--band); color:var(--band-muted); padding-top:34px; padding-bottom:38px; border-top:1px solid var(--gold-frame);}
+.foot-brand{margin:0 0 10px; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:18px; font-weight:700; color:var(--gold-bright);}
+.foot-legal{margin:0; font-size:14px; line-height:1.75;}
+.foot-caution{margin:10px 0 0; font-size:14px; line-height:1.7; color:var(--band-ink);}
+.foot-tip{margin:14px 0 0; padding-top:14px; border-top:1px solid rgba(217,174,98,.28); font-size:13.5px; line-height:1.7; color:var(--band-muted);}
+.foot-tip b{color:var(--gold-bright); font-weight:700;}
+
+/* ---------- 하단 고정 바 ---------- */
+.bottombar{display:none;}
+@media (max-width:759px){
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom));}
+  .bottombar{
+    display:flex; align-items:stretch; gap:8px;
+    position:fixed; left:0; right:0; bottom:0; z-index:50;
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+    background:var(--bar-bg); border-top:1px solid var(--line);
+    box-shadow:0 -8px 24px rgba(0,0,0,.14);
+    -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+  }
+  .bottombar .btn{min-height:54px; padding:6px 10px; font-size:15px; line-height:1.25; border-radius:12px;}
+  .bb-call{flex:0 0 86px; flex-direction:column; gap:2px; font-size:13.5px !important; border-color:var(--line-strong);}
+  .bb-call .ico{width:19px; height:19px;}
+  .bb-order{flex:1 1 auto; font-size:clamp(14px, 4vw, 16px);}
+}
+
+/* ---------- 토스트 ---------- */
+.toast{
+  position:fixed; left:50%; bottom:calc(96px + env(safe-area-inset-bottom)); z-index:80;
+  max-width:calc(100vw - 32px); padding:11px 18px; border-radius:999px;
+  background:#1C3B2B; color:#F4EFE2; border:1px solid rgba(217,174,98,.55);
+  font-size:15px; font-weight:600; line-height:1.5; text-align:center;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+  opacity:0; pointer-events:none; transform:translate(-50%, 10px);
+  transition:opacity .22s ease, transform .22s ease;
+}
+.toast.show{opacity:1; transform:translate(-50%, 0);}
+@media (min-width:760px){ .toast{bottom:28px;} }
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *, *::before, *::after{animation-duration:.01ms !important; transition-duration:.01ms !important;}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="hero">
+  <svg class="hero-leaves" viewBox="0 0 420 420" aria-hidden="true" focusable="false">
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 404 C 120 330 240 220 388 44"/>
+      <path d="M110 322 C 62 286 38 214 52 132 C 118 168 150 246 110 322 Z"/>
+      <path d="M110 322 C 118 280 136 240 170 204"/>
+      <path d="M196 236 C 232 168 300 126 382 118 C 356 190 288 232 196 236 Z"/>
+      <path d="M196 236 C 218 208 246 186 280 170"/>
+      <path d="M300 132 C 316 86 354 52 400 40 C 392 88 362 126 300 132 Z"/>
+      <path d="M64 362 C 28 336 6 290 8 236 C 52 266 70 312 64 362 Z"/>
+    </g>
+  </svg>
+  <div class="wrap hero-inner">
+    <figure class="hero-portrait">
+      <img src="images/coach.jpg" width="750" height="1125" alt="이영란 건강코치와 땃두릅 엔:오 크리스마스 프로필 사진">
+    </figure>
+    <div class="hero-id">
+      <p class="hero-brand">만능인 건강코치 · 땃두릅 엔:오</p>
+      <p class="hero-coach">이영란 건강코치</p>
+      <p class="hero-role">구리·남양주 지점장<br>30년 건강관리 현장 경험 · 8년 힐링센터 운영</p>
+    </div>
+    <div class="hero-copy">
+      <h1>5일 체험부터 편안한 상담까지, <span class="hl">땃두릅 엔:오</span> 전용관</h1>
+      <p class="hero-sub">처음이어도 부담 없이. 이영란 건강코치가 체험 신청부터 섭취 안내, 본품 구성 상담까지 곁에서 안내합니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="https://lead8.phyto.co.kr/m/shop/view.php?gs_id=540" target="_blank" rel="noopener">26,000원 체험 신청</a>
+        <a class="btn btn-ghost" href="tel:01030393435">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.35 1.79.68 2.64a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.44-1.25a2 2 0 0 1 2.11-.45c.85.33 1.74.56 2.64.68A2 2 0 0 1 22 16.92z"/></svg>
+          전화 상담 010-3039-3435
+        </a>
+      </div>
+      <p class="hero-note">5일 체험분 15포 · 1인 1회 특가 · 무료배송</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 01 체험 특가 -->
+  <section class="section" aria-labelledby="offers-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="offers-title"><span class="sec-no" aria-hidden="true">01</span>5일 체험 특가 2종</h2>
+        <p class="sec-sub">처음이시라면 5일 체험분으로 시작해 보세요. 두 구성 모두 1인 1회 특가입니다.</p>
+      </div>
+      <div class="offers">
+
+        <article class="offer">
+          <span class="offer-tag tag-pine">대표 추천 · 기본 체험</span>
+          <h3>땃두릅엔오 5일 체험분 (15포) <span class="plus">+</span> 종이책</h3>
+          <ul class="includes">
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>땃두릅엔오 5일 체험분 15포</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>종이책 1권</li>
+          </ul>
+          <div class="price-block">
+            <p class="was">정가 <s>60,000원</s></p>
+            <p class="now-row"><strong class="now">26,000원</strong><span class="disc">57% 할인</span></p>
+          </div>
+          <ul class="ship">
+            <li>무료배송 (제주·도서산간 추가배송비 부과)</li>
+            <li>1인 최대 1개 구매</li>
+          </ul>
+          <a class="btn btn-pine btn-block" href="https://lead8.phyto.co.kr/m/shop/view.php?gs_id=540" target="_blank" rel="noopener">
+            파이토에서 주문하기
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <p class="btn-note">공식 파이토 결제 화면으로 이동합니다</p>
+        </article>
+
+        <article class="offer">
+          <span class="offer-tag tag-gold">패치 포함 · 프리미엄 체험</span>
+          <h3>땃두릅엔오 5일 체험분 (15포) <span class="plus">+</span> 패치 20매 1박스 <span class="plus">+</span> 종이책</h3>
+          <ul class="includes">
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>땃두릅엔오 5일 체험분 15포</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>패치 20매 1박스</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>종이책 1권</li>
+          </ul>
+          <div class="price-block">
+            <p class="was">정가 <s>136,000원</s></p>
+            <p class="now-row"><strong class="now">38,000원</strong><span class="disc">72% 할인</span></p>
+          </div>
+          <ul class="ship">
+            <li>무료배송 (제주·도서산간 추가배송비 부과)</li>
+            <li>1인 최대 1개 구매</li>
+          </ul>
+          <a class="btn btn-pine btn-block" href="https://lead8.phyto.co.kr/shop/view.php?index_no=818" target="_blank" rel="noopener">
+            파이토에서 주문하기
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <p class="btn-note">공식 파이토 결제 화면으로 이동합니다</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 섭취 루틴 -->
+  <section class="band" aria-labelledby="routine-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="routine-title"><span class="sec-no" aria-hidden="true">02</span>실사 사진으로 보는 섭취 루틴</h2>
+        <p class="sec-sub">물 500ml에 1포를 희석해 하루 3번 천천히 나누어 드세요. 아래 사진을 눌러 단계별로 확인해 보세요.</p>
+      </div>
+
+      <div class="gal">
+        <div class="gal-stage" id="galStage" aria-live="polite">
+          <img id="galImg" src="images/step-box.jpg" width="864" height="1080" alt="땃두릅 엔:오 박스 옆면에 적힌 섭취 안내">
+          <span class="gal-count"><b id="galNum">1</b><span>/ 5</span></span>
+        </div>
+
+        <div class="gal-info">
+          <p class="gal-step" id="galStep">1단계 · 박스 안내 확인</p>
+          <h3 id="galTitle">물 500ml에 1포를 희석해요</h3>
+          <p class="gal-desc" id="galDesc">박스 옆면에 적힌 기본 안내예요. 물 500ml를 준비해 액상형 타입을 물에 희석해 드세요.</p>
+
+          <div class="gal-thumbs" role="group" aria-label="섭취 단계 선택">
+            <button type="button" class="thumb is-active" data-step="0" aria-pressed="true" aria-label="1단계 박스 안내 확인 보기">
+              <img src="images/step-box.jpg" alt="" loading="lazy" width="864" height="1080"><span class="t-no" aria-hidden="true">1</span>
+            </button>
+            <button type="button" class="thumb" data-step="1" aria-pressed="false" aria-label="2단계 스틱 준비 보기">
+              <img src="images/step-stick.jpg" alt="" loading="lazy" width="810" height="1080"><span class="t-no" aria-hidden="true">2</span>
+            </button>
+            <button type="button" class="thumb" data-step="2" aria-pressed="false" aria-label="3단계 물 준비 보기">
+              <img src="images/step-water.jpg" alt="" loading="lazy" width="810" height="1080"><span class="t-no" aria-hidden="true">3</span>
+            </button>
+            <button type="button" class="thumb" data-step="3" aria-pressed="false" aria-label="4단계 물에 붓기 보기">
+              <img src="images/step-pour.jpg" alt="" loading="lazy" width="810" height="1080"><span class="t-no" aria-hidden="true">4</span>
+            </button>
+            <button type="button" class="thumb" data-step="4" aria-pressed="false" aria-label="5단계 희석 완성 보기">
+              <img src="images/step-ready.jpg" alt="" loading="lazy" width="810" height="1080"><span class="t-no" aria-hidden="true">5</span>
+            </button>
+          </div>
+
+          <div class="gal-nav">
+            <button type="button" class="btn btn-band" id="galPrev">← 이전 단계</button>
+            <button type="button" class="btn btn-band" id="galNext">다음 단계 →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 본품 구성 -->
+  <section class="section" aria-labelledby="bulk-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="bulk-title"><span class="sec-no" aria-hidden="true">03</span>본품 구성 안내</h2>
+        <p class="sec-sub">체험 뒤 이어 드릴 본품 구성이에요. 어떤 구성이 맞으실지, 어떤 카드 조건이 가능한지는 전화 상담으로 편하게 안내해 드립니다.</p>
+      </div>
+
+      <div class="plate">
+        <table class="ledger">
+          <caption class="sr-only">본품 구성별 수량과 가격</caption>
+          <thead>
+            <tr><th scope="col">구성</th><th scope="col">가격</th><th scope="col">안내</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">30포</th>
+              <td class="l-price">140,000원</td>
+              <td class="l-note">입문 구성</td>
+            </tr>
+            <tr>
+              <th scope="row">90포</th>
+              <td class="l-price">360,000원</td>
+              <td class="l-note">한 달 집중 관리</td>
+            </tr>
+            <tr class="pick">
+              <th scope="row">270포</th>
+              <td class="l-price">990,000원</td>
+              <td class="l-note">3개월 본품 · 농협카드 6개월 무이자 월 165,000원꼴 상담 안내</td>
+            </tr>
+            <tr>
+              <th scope="row">540포</th>
+              <td class="l-price">1,800,000원</td>
+              <td class="l-note">가족·장기 관리</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="bulk-caution">본품 구성 및 카드 무이자 안내는 전화 상담 시 최신 조건으로 확인해 드립니다.</p>
+        <div class="bulk-actions">
+          <a class="btn btn-pine" href="tel:01030393435">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.35 1.79.68 2.64a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.44-1.25a2 2 0 0 1 2.11-.45c.85.33 1.74.56 2.64.68A2 2 0 0 1 22 16.92z"/></svg>
+            본품 상담 전화하기 010-3039-3435
+          </a>
+          <a class="btn btn-line" href="https://lead8.phyto.co.kr/" target="_blank" rel="noopener">파이토 전체 상품 보러가기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 제품 정보 & 약속 -->
+  <section class="section" aria-labelledby="info-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="info-title"><span class="sec-no" aria-hidden="true">04</span>제품 정보와 건강코치 약속</h2>
+        <p class="sec-sub">라벨에 적힌 내용을 그대로 안내해 드리고, 체험하시는 동안 세 단계로 챙겨 드립니다.</p>
+      </div>
+
+      <div class="info-grid">
+        <article class="plate">
+          <h3 class="plate-title">제품 정보 요약 <small>라벨 기준</small></h3>
+          <dl class="facts">
+            <div><dt>제품명</dt><dd>땃두릅 엔:오(NO) 天蔘</dd></div>
+            <div><dt>식품 유형</dt><dd>액상 차류</dd></div>
+            <div><dt>내용량</dt><dd>1포 20g · 1kcal</dd></div>
+            <div><dt>원재료명</dt><dd>채소추출물혼합액04호 99.93%(땃두릅줄기 100% 백두산(중국), 양배추, 쌀눈, 상추, 대두, 마늘 등의 발효추출물 농축액, 효모, 글루타치온 외)</dd></div>
+            <div><dt>섭취 방법</dt><dd>물 500ml에 1포를 희석해 하루 3번 천천히 나누어 드세요.</dd></div>
+          </dl>
+          <p class="caution">※ 본 페이지는 제품 안내용이며 의약품이 아닙니다. 증상이 이어지면 반드시 전문의와 상담하세요.</p>
+        </article>
+
+        <article class="plate">
+          <h3 class="plate-title">건강코치 약속 3단계</h3>
+          <ol class="promise">
+            <li>
+              <span class="p-num" aria-hidden="true">1</span>
+              <div>
+                <h4>체험 도착 후 복용 안내</h4>
+                <p>체험분이 도착하면 안부 문자와 함께 정확한 섭취 방법을 안내해 드립니다.</p>
+              </div>
+            </li>
+            <li>
+              <span class="p-num" aria-hidden="true">2</span>
+              <div>
+                <h4>5일차 맞춤 구성 상담</h4>
+                <p>5일 체험이 끝나는 무렵, 생활 패턴에 맞는 본품 구성을 함께 살펴봅니다.</p>
+              </div>
+            </li>
+            <li>
+              <span class="p-num" aria-hidden="true">3</span>
+              <div>
+                <h4>섭취 중 밀착 안부 케어</h4>
+                <p>섭취 중 궁금한 점이나 불편함이 있으시면 편히 연락 주세요. 010-3039-3435로 끝까지 챙겨 드립니다.</p>
+              </div>
+            </li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 자주 묻는 질문 -->
+  <section class="section" aria-labelledby="faq-title" style="padding-top:0;">
+    <div class="wrap narrow">
+      <div class="sec-head">
+        <h2 id="faq-title"><span class="sec-no" aria-hidden="true">05</span>자주 묻는 질문</h2>
+        <p class="sec-sub">궁금한 점을 눌러 펼쳐 확인해 보세요.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq">
+          <h3 class="faq-h">
+            <button type="button" class="faq-q" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+              <span class="q-mark" aria-hidden="true">Q</span><span class="q-text">어떻게 마시나요?</span><span class="q-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
+            <div class="faq-a-inner"><p>물 500ml에 1포를 희석해 하루 3번 천천히 나누어 드세요.</p></div>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h3 class="faq-h">
+            <button type="button" class="faq-q" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+              <span class="q-mark" aria-hidden="true">Q</span><span class="q-text">처음 체험해 보는데 26,000원과 38,000원 차이는 뭔가요?</span><span class="q-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
+            <div class="faq-a-inner"><p>패치 20매 1박스 포함 여부입니다. 처음 부담 없이 액상만 경험하시려면 26,000원, 관절·부위 케어용 패치까지 같이 써 보시려면 38,000원 구성을 선택해 주세요.</p></div>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h3 class="faq-h">
+            <button type="button" class="faq-q" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+              <span class="q-mark" aria-hidden="true">Q</span><span class="q-text">결제는 안전한가요?</span><span class="q-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
+            <div class="faq-a-inner"><p>주문하기를 누르면 공식 파이토(lead8.phyto.co.kr) 결제 화면으로 이동하며, 비회원 주문조회도 가능합니다.</p></div>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h3 class="faq-h">
+            <button type="button" class="faq-q" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+              <span class="q-mark" aria-hidden="true">Q</span><span class="q-text">배송비와 배송 기간은 어떻게 되나요?</span><span class="q-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
+            <div class="faq-a-inner"><p>기본 무료배송이며 제주·도서산간에는 추가 배송비가 있습니다. 오후 2시 이전 주문은 당일 발송 안내되고 있습니다(물량에 따라 지연될 수 있습니다).</p></div>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h3 class="faq-h">
+            <button type="button" class="faq-q" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">
+              <span class="q-mark" aria-hidden="true">Q</span><span class="q-text">섭취 중 불편함을 느끼면 어떻게 하나요?</span><span class="q-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">
+            <div class="faq-a-inner"><p>억지로 드시지 말고 섭취량과 희석 농도를 조절해 보세요. 010-3039-3435로 편히 연락 주시거나, 증상이 이어지면 전문의와 상담하세요.</p></div>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h3 class="faq-h">
+            <button type="button" class="faq-q" id="faq-q6" aria-expanded="false" aria-controls="faq-a6">
+              <span class="q-mark" aria-hidden="true">Q</span><span class="q-text">본품 구성 및 매장 방문 체험도 가능한가요?</span><span class="q-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">
+            <div class="faq-a-inner"><p>남양주 본사직영 1호점 방문 상담이 가능하며, 본품 구성과 카드 무이자 조건은 전화로 안내해 드립니다.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 오시는 길 -->
+  <section class="section" aria-labelledby="visit-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="visit-title"><span class="sec-no" aria-hidden="true">06</span>오시는 길 &amp; 매장 안내</h2>
+        <p class="sec-sub">직접 만나 상담하고 싶으실 때 편하게 오세요.</p>
+      </div>
+
+      <div class="visit-card">
+        <div class="visit-main">
+          <p class="visit-name">천현수 박사 관절염 연구소 본사직영 1호점</p>
+          <p class="visit-addr" id="visitAddr">경기도 남양주시 경춘로 490 지금디포레 1138호</p>
+          <div class="visit-btns">
+            <button type="button" class="btn btn-pine" id="copyAddrBtn">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              주소 복사
+            </button>
+            <a class="btn btn-line" href="tel:01030393435">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.35 1.79.68 2.64a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.44-1.25a2 2 0 0 1 2.11-.45c.85.33 1.74.56 2.64.68A2 2 0 0 1 22 16.92z"/></svg>
+              전화 상담 010-3039-3435
+            </a>
+          </div>
+          <p class="visit-note">매장 방문 상담 및 본품 구성·카드 무이자 조건은 전화로 안내해 드립니다.</p>
+        </div>
+
+        <div class="visit-side">
+          <p class="visit-side-label">온라인 쇼핑몰</p>
+          <p class="visit-side-title">파이토 공식몰</p>
+          <p class="visit-side-desc">lead8.phyto.co.kr에서 모든 상품과 주문 내역을 확인하실 수 있어요.</p>
+          <a class="btn btn-gold" href="https://lead8.phyto.co.kr/" target="_blank" rel="noopener">파이토 전체 상품 보러가기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-brand">만능인 건강코치 · 땃두릅 엔:오</p>
+    <p class="foot-legal">판매처: 리드업 (사업자등록번호 4781103244) · 유통전문판매원/제조원: 농업회사법인(유)휴먼에노스 (전북특별자치도 완주군 소양면 원암로 72번지) · 소비자상담: 063-246-5588 · 파이토 고객센터: 1833-6201 · 결제 및 배송은 파이토(lead8.phyto.co.kr) 공식 페이지에서 안전하게 진행됩니다.</p>
+    <p class="foot-caution">※ 본 페이지는 제품 안내용이며 의약품이 아닙니다. 증상이 이어지면 반드시 전문의와 상담하세요.</p>
+    <p class="foot-tip">휴대폰에서 이 화면을 열고 <b>공유 → 홈 화면에 추가</b>(안드로이드 크롬은 <b>⋮ → 홈 화면에 추가</b>)를 누르면 앱처럼 바로 열 수 있어요.</p>
+  </div>
+</footer>
+
+<nav class="bottombar" aria-label="빠른 상담과 주문">
+  <a class="btn btn-line bb-call" href="tel:01030393435">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.35 1.79.68 2.64a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.44-1.25a2 2 0 0 1 2.11-.45c.85.33 1.74.56 2.64.68A2 2 0 0 1 22 16.92z"/></svg>
+    전화상담
+  </a>
+  <a class="btn btn-pine bb-order" href="https://lead8.phyto.co.kr/m/shop/view.php?gs_id=540" target="_blank" rel="noopener">5일 체험 26,000원 주문하기</a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 섭취 루틴 5단계 갤러리 ---------- */
+  var steps = [
+    {
+      img: "images/step-box.jpg",
+      alt: "땃두릅 엔:오 박스 옆면에 적힌 섭취 안내",
+      label: "1단계 · 박스 안내 확인",
+      title: "물 500ml에 1포를 희석해요",
+      desc: "박스 옆면에 적힌 기본 안내예요. 물 500ml를 준비해 액상형 타입을 물에 희석해 드세요."
+    },
+    {
+      img: "images/step-stick.jpg",
+      alt: "흰색 스틱 파우치 3포 실물",
+      label: "2단계 · 스틱 준비",
+      title: "스틱 파우치 1포를 꺼내요",
+      desc: "흰색 스틱 파우치 1포는 20g · 1kcal예요. 한 포를 꺼내 준비해 주세요."
+    },
+    {
+      img: "images/step-water.jpg",
+      alt: "500ml 유리병에 담긴 물",
+      label: "3단계 · 물 준비",
+      title: "물 500ml를 준비해요",
+      desc: "유리병에 물 500ml를 담아 두면 스틱 1포를 희석하기 좋아요."
+    },
+    {
+      img: "images/step-pour.jpg",
+      alt: "스틱을 뜯어 유리병의 물에 붓는 장면",
+      label: "4단계 · 물에 붓기",
+      title: "스틱을 뜯어 물에 부어요",
+      desc: "스틱 끝을 뜯어 500ml 물에 한 포를 천천히 부어요."
+    },
+    {
+      img: "images/step-ready.jpg",
+      alt: "물에 진하게 희석된 황금빛 액상",
+      label: "5단계 · 희석 완성",
+      title: "진한 황금빛으로 퍼지면 완성",
+      desc: "액상이 물에 진하게 퍼져 황금빛이 되면 완성! 잘 흔들어 하루 3번 천천히 나누어 드세요."
+    }
+  ];
+
+  var cur = 0;
+  var stage = document.getElementById("galStage");
+  var imgEl = document.getElementById("galImg");
+  var numEl = document.getElementById("galNum");
+  var stepEl = document.getElementById("galStep");
+  var titleEl = document.getElementById("galTitle");
+  var descEl = document.getElementById("galDesc");
+  var thumbs = Array.prototype.slice.call(document.querySelectorAll(".thumb"));
+
+  function showStep(i, animate){
+    var n = steps.length;
+    cur = ((i % n) + n) % n;
+    var s = steps[cur];
+    imgEl.src = s.img;
+    imgEl.alt = s.alt;
+    numEl.textContent = String(cur + 1);
+    stepEl.textContent = s.label;
+    titleEl.textContent = s.title;
+    descEl.textContent = s.desc;
+    thumbs.forEach(function(t, idx){
+      var on = (idx === cur);
+      t.classList.toggle("is-active", on);
+      t.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    if (animate){
+      stage.classList.remove("swap");
+      void stage.offsetWidth;
+      stage.classList.add("swap");
+    }
+  }
+
+  thumbs.forEach(function(t){
+    t.addEventListener("click", function(){
+      var i = parseInt(t.getAttribute("data-step"), 10);
+      showStep(isNaN(i) ? 0 : i, true);
+    });
+  });
+  document.getElementById("galPrev").addEventListener("click", function(){ showStep(cur - 1, true); });
+  document.getElementById("galNext").addEventListener("click", function(){ showStep(cur + 1, true); });
+
+  /* 좌우로 넘기기 */
+  var sx = null, sy = null;
+  stage.addEventListener("pointerdown", function(e){ sx = e.clientX; sy = e.clientY; });
+  stage.addEventListener("pointerup", function(e){
+    if (sx === null) return;
+    var dx = e.clientX - sx, dy = e.clientY - sy;
+    sx = null; sy = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.4){
+      showStep(cur + (dx < 0 ? 1 : -1), true);
+    }
+  });
+  stage.addEventListener("pointercancel", function(){ sx = null; sy = null; });
+
+  /* ---------- 자주 묻는 질문 아코디언 ---------- */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll(".faq-q"));
+  faqBtns.forEach(function(btn){
+    var panel = document.getElementById(btn.getAttribute("aria-controls"));
+    btn.addEventListener("click", function(){
+      var isOpen = btn.getAttribute("aria-expanded") === "true";
+      faqBtns.forEach(function(other){
+        if (other !== btn && other.getAttribute("aria-expanded") === "true"){
+          other.setAttribute("aria-expanded", "false");
+          var p = document.getElementById(other.getAttribute("aria-controls"));
+          if (p) p.style.maxHeight = "0px";
+        }
+      });
+      if (isOpen){
+        btn.setAttribute("aria-expanded", "false");
+        panel.style.maxHeight = "0px";
+      } else {
+        btn.setAttribute("aria-expanded", "true");
+        panel.style.maxHeight = panel.scrollHeight + "px";
+      }
+    });
+  });
+  window.addEventListener("resize", function(){
+    faqBtns.forEach(function(btn){
+      if (btn.getAttribute("aria-expanded") === "true"){
+        var p = document.getElementById(btn.getAttribute("aria-controls"));
+        if (p) p.style.maxHeight = p.scrollHeight + "px";
+      }
+    });
+  });
+
+  /* ---------- 주소 복사 + 화면 안 토스트 ---------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2600);
+  }
+
+  var addrEl = document.getElementById("visitAddr");
+  document.getElementById("copyAddrBtn").addEventListener("click", function(){
+    var text = addrEl.textContent.trim();
+    var ok = false;
+    /* 임시 입력칸에 주소를 담아 선택한 뒤 복사 (앱 화면 안에서 동작하는 방식) */
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "0";
+    ta.style.width = "1px";
+    ta.style.height = "1px";
+    ta.style.opacity = "0";
+    ta.style.fontSize = "16px";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    try { ta.setSelectionRange(0, ta.value.length); } catch(e){}
+    try { ok = document.execCommand("copy"); } catch(e){ ok = false; }
+    document.body.removeChild(ta);
+    if (!ok){
+      /* 복사가 막히면 화면의 주소 글자를 선택해 두어 길게 눌러 복사할 수 있게 한다 */
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(addrEl);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      } catch(e){}
+    }
+    showToast(ok ? "주소를 복사했어요" : "주소를 길게 눌러 복사해 주세요");
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "이영란 건강코치 · 땃두릅 엔:오 쇼핑몰",
+  "short_name": "땃두릅 엔:오",
+  "description": "이영란 건강코치가 안내하는 땃두릅 엔:오 전용 쇼핑몰. 5일 체험 26,000원부터.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16301F",
+  "theme_color": "#16301F",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
