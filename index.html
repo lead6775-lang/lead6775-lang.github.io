@@ -382,7 +382,7 @@ button{font:inherit;}
 .faq-a-inner p{margin:0; padding:0 34px 20px 34px; font-size:16.5px; line-height:1.8; color:var(--ink-soft);}
 @media (max-width:480px){ .faq-a-inner p{padding-left:30px; padding-right:8px;} }
 
-/* ---------- 06 유튜브 건강 채널 ---------- */
+/* ---------- 06 유튜브 · 네이버 블로그 ---------- */
 .yt-grid{display:grid; grid-template-columns:minmax(0,1fr); gap:18px;}
 @media (min-width:760px){ .yt-grid{grid-template-columns:repeat(2, minmax(0,1fr)); gap:22px;} }
 .yt-card{display:flex; flex-direction:column; gap:12px; padding:24px 20px 22px;}
@@ -394,6 +394,38 @@ button{font:inherit;}
 .yt-name{margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:22px; font-weight:700; line-height:1.4; letter-spacing:-0.01em; color:var(--ink);}
 .yt-desc{margin:0; font-size:16.5px; line-height:1.7; color:var(--ink-soft);}
 .yt-btn{margin-top:auto;}
+/* 네이버 블로그 카드 (유튜브 2열 아래 전체폭) */
+.nl-card{
+  grid-column:1 / -1; display:grid; align-items:center; gap:12px;
+  grid-template-columns:auto minmax(0,1fr);
+  grid-template-areas:"mark titles" "desc desc" "btn btn";
+  padding:22px 20px 20px; text-decoration:none; color:inherit;
+  border-color:rgba(3,199,90,.6);
+  transition:transform .15s ease, border-color .2s ease;
+}
+.nl-card::before{border-color:rgba(3,199,90,.3);}
+.nl-card:hover{border-color:#03C75A; transform:translateY(-2px);}
+.nl-card:active{transform:scale(.995);}
+@media (min-width:760px){
+  .nl-card{
+    grid-template-columns:auto minmax(0,1fr) auto;
+    grid-template-areas:"mark titles btn" "mark desc btn";
+    gap:8px 18px; padding:24px 26px;
+  }
+}
+@media (min-width:860px){ .nl-card{padding:26px 28px;} }
+.nl-mark{grid-area:mark; display:block; width:46px; height:46px;}
+.nl-titles{grid-area:titles; min-width:0; display:flex; flex-direction:column; align-items:flex-start; gap:4px;}
+.nl-badge{
+  display:inline-block; padding:2px 10px 3px; border-radius:999px;
+  background:#03C75A; color:#04291A;
+  font-size:12.5px; font-weight:800; line-height:1.45; letter-spacing:.01em;
+}
+.nl-name{margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif; font-size:21px; font-weight:700; line-height:1.4; letter-spacing:-0.01em; color:var(--ink);}
+.nl-desc{grid-area:desc; margin:0; font-size:16px; line-height:1.7; color:var(--ink-soft);}
+.nl-btn{grid-area:btn; background:#03C75A; color:#04291A; border-color:transparent; box-shadow:0 6px 16px rgba(3,199,90,.22);}
+.nl-btn:hover{filter:brightness(1.06);}
+@media (min-width:760px){ .nl-btn{align-self:center; min-width:210px;} }
 
 /* ---------- 성탄 특집 · 웃음 선물 3선 ---------- */
 .xmas{
@@ -885,8 +917,8 @@ button{font:inherit;}
   <section class="section" aria-labelledby="yt-title" style="padding-top:0;">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="yt-title"><span class="sec-no" aria-hidden="true">06</span>유튜브 건강 채널</h2>
-        <p class="sec-sub">영상으로도 건강 습관을 이어가세요. 두 채널에서 짧고 쉬운 건강 이야기를 만나 보실 수 있어요.</p>
+        <h2 id="yt-title"><span class="sec-no" aria-hidden="true">06</span>유튜브 · 네이버 블로그</h2>
+        <p class="sec-sub">영상으로도, 글로도 건강 습관을 이어가세요. 두 유튜브 채널과 네이버 블로그에서 짧고 쉬운 건강 이야기를 만나 보실 수 있어요.</p>
       </div>
 
       <div class="yt-grid">
@@ -913,6 +945,16 @@ button{font:inherit;}
           <p class="yt-desc">이영란 건강코치의 운동 시범 · 생활 건강 쇼츠</p>
           <a class="btn btn-pine btn-block yt-btn" href="https://www.youtube.com/@관절만능인" target="_blank" rel="noopener"><span>관절연구소 보러가기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></span></a>
         </article>
+
+        <a class="plate nl-card" href="https://blog.naver.com/lead880" target="_blank" rel="noopener noreferrer">
+          <svg class="nl-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="1" y="1" width="22" height="22" rx="6" fill="#03C75A"/><path fill="#FFFFFF" d="M6.6 17.4V6.6h2.3L15 13.9V6.6h2.4v10.8h-2.3L9 10.1v7.3H6.6Z"/></svg>
+          <div class="nl-titles">
+            <span class="nl-badge">네이버 블로그</span>
+            <h3 class="nl-name">관절만능인코치 · 네이버 블로그</h3>
+          </div>
+          <p class="nl-desc">땃두릅건강과AI 마케팅 실전연구소 — 건강 이야기·성탄 인사·최신 소식을 글로 편하게 만나 보세요.</p>
+          <span class="btn btn-block nl-btn">네이버 블로그 보러가기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></span>
+        </a>
       </div>
     </div>
   </section>
