@@ -395,6 +395,54 @@ button{font:inherit;}
 .yt-desc{margin:0; font-size:16.5px; line-height:1.7; color:var(--ink-soft);}
 .yt-btn{margin-top:auto;}
 
+/* ---------- 성탄 특집 · 웃음 선물 3선 ---------- */
+.xmas{
+  position:relative; overflow:hidden;
+  padding-top:42px; padding-bottom:44px;
+  background:linear-gradient(170deg, #1B3A2A 0%, #142E20 55%, #102419 100%);
+  color:#F6F1E4;
+  border-top:1px solid var(--gold-frame); border-bottom:1px solid var(--gold-frame);
+}
+@media (min-width:860px){ .xmas{padding-top:56px; padding-bottom:58px;} }
+.xmas .sec-head h2{color:#F6F1E4;}
+.xmas .sec-no{background:transparent; color:var(--gold-bright); border-color:rgba(217,174,98,.5);}
+.xmas .sec-sub{color:#D2DACD;}
+.xmas-grid{display:grid; grid-template-columns:minmax(0,1fr); gap:14px;}
+@media (min-width:780px){ .xmas-grid{grid-template-columns:repeat(3, minmax(0,1fr)); gap:20px;} }
+.xs-card{
+  display:grid; grid-template-columns:112px minmax(0,1fr); gap:14px; align-items:center;
+  min-width:0; padding:10px; text-decoration:none; color:inherit;
+  background:rgba(246,241,228,.06); border:1px solid rgba(217,174,98,.42); border-radius:14px;
+  transition:transform .15s ease, background .2s ease, border-color .2s ease;
+}
+.xs-card:hover{background:rgba(246,241,228,.12); border-color:rgba(217,174,98,.8); transform:translateY(-2px);}
+.xs-card:active{transform:scale(.99);}
+.xs-thumb{
+  display:block; width:100%; aspect-ratio:9 / 16; overflow:hidden;
+  border-radius:10px; background:#0C1812; border:1px solid rgba(217,174,98,.35);
+}
+.xs-thumb img{width:100%; height:100%; object-fit:cover; object-position:50% 28%; display:block;}
+.xs-body{min-width:0; display:flex; flex-direction:column; gap:6px;}
+.xs-badge{
+  align-self:flex-start; display:inline-block; padding:3px 10px; border-radius:999px;
+  background:var(--gold-bright); color:#221A0B;
+  font-size:12.5px; font-weight:800; line-height:1.45; letter-spacing:.01em;
+}
+.xs-title{
+  margin:0; font-family:Hahmlet, "Noto Serif KR", Georgia, serif;
+  font-size:19px; font-weight:700; line-height:1.35; letter-spacing:-0.01em; color:#F6F1E4;
+}
+.xs-desc{margin:0; font-size:14.5px; line-height:1.6; color:#CDD6C8;}
+.xs-cta{display:inline-flex; align-items:center; gap:4px; margin-top:2px; font-size:14px; font-weight:700; line-height:1.4; color:var(--gold-bright);}
+@media (min-width:780px){
+  .xs-card{display:flex; flex-direction:column; align-items:stretch; gap:0; padding:12px 12px 16px;}
+  .xs-thumb{aspect-ratio:4 / 5;}
+  .xs-body{flex:1 1 auto; padding:14px 4px 0; gap:8px;}
+  .xs-title{font-size:21px;}
+  .xs-desc{font-size:15.5px; line-height:1.65;}
+  .xs-cta{margin-top:auto; padding-top:10px;}
+}
+
 /* ---------- 07 오시는 길 ---------- */
 .visit-card{
   display:grid; grid-template-columns:minmax(0,1fr); gap:20px;
@@ -502,6 +550,54 @@ button{font:inherit;}
 </header>
 
 <main id="main">
+
+  <!-- 성탄 특집 · 웃음 선물 3선 -->
+  <section class="xmas" aria-labelledby="xmas-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="xmas-title"><span class="sec-no" aria-hidden="true">🎄</span>성탄 특집 · 웃음 선물 3선</h2>
+        <p class="sec-sub">오늘 성탄을 맞아 새로 올린 웃음 쇼츠 3편입니다. 카드를 누르면 유튜브에서 바로 보실 수 있어요.</p>
+      </div>
+
+      <div class="xmas-grid">
+        <a class="xs-card" href="https://youtube.com/shorts/bhv7X3JBhLk" target="_blank" rel="noopener noreferrer">
+          <span class="xs-thumb">
+            <img src="images/xmas-agungi.jpg" width="640" height="1138" loading="lazy" alt="전통 아궁이 앞에서 그을음 묻은 산타가 활짝 웃고 있는 성탄 쇼츠 장면">
+          </span>
+          <span class="xs-body">
+            <span class="xs-badge">🔥 15초 폭소</span>
+            <h3 class="xs-title">K-아궁이 산타</h3>
+            <p class="xs-desc">전통 아궁이 굴뚝으로 떨어진 산타의 대참사! "여기 벽난로 아니었어?!"</p>
+            <span class="xs-cta">쇼츠 보러가기 <span aria-hidden="true">▶</span><span class="sr-only"> (새 창에서 열림)</span></span>
+          </span>
+        </a>
+
+        <a class="xs-card" href="https://youtube.com/shorts/TL8FAwE2m_Q" target="_blank" rel="noopener noreferrer">
+          <span class="xs-thumb">
+            <img src="images/xmas-sleigh.jpg" width="640" height="1138" loading="lazy" alt="설원에서 루돌프가 끄는 썰매를 타고 이영란 산타가 환하게 웃는 3D 애니 장면">
+          </span>
+          <span class="xs-body">
+            <span class="xs-badge">🛷 3D 애니 · 1:41</span>
+            <h3 class="xs-title">출동! 이영란 산타 썰매</h3>
+            <p class="xs-desc">지구촌 할머니 할아버지 다 모였다! 배꼽 빠지는 루돌프 썰매 대소동!</p>
+            <span class="xs-cta">쇼츠 보러가기 <span aria-hidden="true">▶</span><span class="sr-only"> (새 창에서 열림)</span></span>
+          </span>
+        </a>
+
+        <a class="xs-card" href="https://youtube.com/shorts/WeF8Z--MuPY" target="_blank" rel="noopener noreferrer">
+          <span class="xs-thumb">
+            <img src="images/xmas-santa-me.jpg" width="640" height="1138" loading="lazy" alt="트리와 벽난로 앞에서 산타와 이영란 건강코치가 함께 환하게 웃는 성탄 쇼츠 장면">
+          </span>
+          <span class="xs-body">
+            <span class="xs-badge">🤣 인기! · 1:56</span>
+            <h3 class="xs-title">산타랑 나랑 둘이서</h3>
+            <p class="xs-desc">명품 말고 웃음! 굴뚝 삐끗 산타랑 아이고~ 웃다 코끝 찡한 캐롤!</p>
+            <span class="xs-cta">쇼츠 보러가기 <span aria-hidden="true">▶</span><span class="sr-only"> (새 창에서 열림)</span></span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
 
   <!-- 01 체험 특가 -->
   <section class="section" aria-labelledby="offers-title">
