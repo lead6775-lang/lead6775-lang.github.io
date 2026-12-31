@@ -283,7 +283,7 @@ button{font:inherit;}
   transition:box-shadow .2s ease, border-color .2s ease, transform .15s ease;
 }
 .pcard:hover{box-shadow:var(--shadow); border-color:var(--line-2);}
-.pcard.is-best{border-color:var(--wine-line); box-shadow:0 10px 26px rgba(158,27,47,.10);}
+.pcard.is-featured{border-color:var(--wine-line); box-shadow:0 10px 26px rgba(158,27,47,.10);}
 @media (min-width:560px){ .pcard{padding:22px 20px 20px;} }
 @media (min-width:1020px){ .pcard{padding:26px 24px 22px;} }
 .pcard-top{display:flex; align-items:flex-start; justify-content:space-between; gap:10px; min-height:44px;}
@@ -293,23 +293,14 @@ button{font:inherit;}
 }
 .pbadge.b-wine{background:var(--wine); color:#FFFFFF;}
 .pbadge.b-soft{background:var(--gold-soft); color:var(--gold-ink); border:1px solid var(--gold-line);}
-.pdisc{
-  flex:0 0 auto; display:inline-flex; flex-direction:column; align-items:center; justify-content:center;
-  min-width:64px; padding:6px 10px 7px; border-radius:12px;
-  background:var(--wine); color:#FFFFFF; line-height:1;
-  box-shadow:0 6px 14px rgba(158,27,47,.26);
-}
-.pdisc b{font-size:25px; font-weight:800; letter-spacing:-.04em;}
-.pdisc i{font-style:normal; font-size:12px; font-weight:700; margin-top:2px; opacity:.95;}
 .pname{margin:0; font-size:19px; font-weight:800; line-height:1.42; letter-spacing:-.025em; color:var(--ink);}
 .pname .plus{color:var(--gold); font-weight:800;}
 .pdesc{margin:0; font-size:15.5px; line-height:1.6; color:var(--muted);}
 .pprice{margin-top:2px;}
-.pwas{margin:0; font-size:15px; color:var(--muted);}
-.pwas s{text-decoration-thickness:1.5px;}
-.pnow{margin:1px 0 0; line-height:1.15;}
+.pnow{margin:0; line-height:1.15;}
+.pfrom{margin:6px 0 0; font-size:13.5px; line-height:1.5; color:var(--muted);}
 .pnow strong{font-size:clamp(29px, 7.6vw, 36px); font-weight:800; letter-spacing:-.04em; color:var(--ink); font-variant-numeric:tabular-nums;}
-.pcard.is-best .pnow strong{color:var(--wine-ink);}
+.pcard.is-featured .pnow strong{color:var(--wine-ink);}
 .pmeta{list-style:none; margin:0; padding:0; display:grid; gap:4px;}
 .pmeta li{position:relative; padding-left:14px; font-size:14.5px; line-height:1.55; color:var(--muted);}
 .pmeta li::before{content:""; position:absolute; left:2px; top:.62em; width:5px; height:5px; border-radius:50%; background:var(--gold);}
@@ -664,13 +655,13 @@ button{font:inherit;}
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 
-<div class="notice">5일 체험 26,000원부터 · 전 구성 무료배송 · 이영란 코치 직접 상담</div>
+<div class="notice">본사 공식몰 동일 가격 안내 · 5일 체험 26,000원부터 · 전 구성 무료배송</div>
 
 <header class="hd" id="top">
   <div class="wrap hd-in">
     <a class="brand" href="#top">이영란 <b>코치 몰</b></a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#products" data-tab="trial">체험 특가</a>
+      <a href="#products" data-tab="trial">5일 체험 구성</a>
       <a href="#products" data-tab="bulk">본품 구성</a>
       <a href="#routine">섭취법</a>
       <a href="#media">상담·영상</a>
@@ -703,7 +694,7 @@ button{font:inherit;}
             전화 상담 010-3039-3435
           </a>
         </div>
-        <p class="hero-note">5일 체험분 15포 · 1인 1회 특가 · 전 구성 무료배송</p>
+        <p class="hero-note">본사 공식몰 동일 가격 안내 · 별도 할인 없음 · 전 구성 무료배송</p>
       </div>
     </div>
     <div class="wrap hero-badges-wrap">
@@ -716,32 +707,31 @@ button{font:inherit;}
     </div>
   </section>
 
-  <!-- 베스트 · 특가 상품관 -->
+  <!-- 공식 구성 한눈에 보기 -->
   <section class="section" id="products" aria-labelledby="products-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="products-title">베스트 · <span class="em">특가 상품관</span></h2>
-        <p class="sec-sub">입문 1위 5일 체험 특가부터 1달·3달·장기 구성까지 한눈에 비교해 보세요. 원하시는 구성을 누르면 아래에 맞춰 보여 드립니다.</p>
+        <h2 id="products-title">공식 구성 <span class="em">한눈에 보기</span></h2>
+        <p class="sec-sub">본사 공식몰과 동일한 공식 가격으로 안내드립니다. 별도 할인은 없으며, 처음이신 분부터 꾸준히 드시는 분까지 5일 체험 구성과 1달·3달·장기 구성을 한눈에 비교해 보세요. 원하시는 구성을 누르면 아래에 맞춰 보여 드립니다.</p>
       </div>
 
       <div class="tabs" role="tablist" aria-label="상품 분류">
         <button type="button" class="tab" role="tab" id="tab-all" aria-selected="true" aria-controls="pgrid" data-tab="all">전체</button>
-        <button type="button" class="tab" role="tab" id="tab-trial" aria-selected="false" aria-controls="pgrid" data-tab="trial" tabindex="-1">5일 체험 특가</button>
+        <button type="button" class="tab" role="tab" id="tab-trial" aria-selected="false" aria-controls="pgrid" data-tab="trial" tabindex="-1">5일 체험 구성</button>
         <button type="button" class="tab" role="tab" id="tab-bulk" aria-selected="false" aria-controls="pgrid" data-tab="bulk" tabindex="-1">본품 구성</button>
       </div>
 
       <div class="pgrid" id="pgrid" role="tabpanel" aria-labelledby="tab-all">
 
-        <article class="pcard is-best" data-cat="trial">
+        <article class="pcard is-featured" data-cat="trial">
           <div class="pcard-top">
-            <span class="pbadge b-wine">입문 1위</span>
-            <span class="pdisc" aria-label="57퍼센트 할인"><b>57%</b><i>↓ 할인</i></span>
+            <span class="pbadge b-wine">첫 체험 기본</span>
           </div>
           <h3 class="pname">P 땃두릅엔오 5일 체험분(15포) <span class="plus">+</span> 종이책</h3>
           <p class="pdesc">처음이시라면 부담 없이 5일 먼저 경험해 보세요.</p>
           <div class="pprice">
-            <p class="pwas">정가 <s>60,000원</s></p>
             <p class="pnow"><strong>26,000원</strong></p>
+            <p class="pfrom">본사 공식 5일 체험가 (1인 1회)</p>
           </div>
           <ul class="pmeta">
             <li>땃두릅엔오 15포 + 종이책 1권</li>
@@ -757,13 +747,12 @@ button{font:inherit;}
         <article class="pcard" data-cat="trial">
           <div class="pcard-top">
             <span class="pbadge b-soft">패치 세트</span>
-            <span class="pdisc" aria-label="72퍼센트 할인"><b>72%</b><i>↓ 할인</i></span>
           </div>
           <h3 class="pname">P 땃두릅엔오 5일 체험분(15포) <span class="plus">+</span> 패치 20매 1박스 <span class="plus">+</span> 종이책</h3>
           <p class="pdesc">패치까지 함께 챙겨 드리는 프리미엄 체험 구성이에요.</p>
           <div class="pprice">
-            <p class="pwas">정가 <s>136,000원</s></p>
             <p class="pnow"><strong>38,000원</strong></p>
+            <p class="pfrom">본사 공식 패치 세트 체험가 (1인 1회)</p>
           </div>
           <ul class="pmeta">
             <li>땃두릅엔오 15포 + 패치 20매 1박스 + 종이책 1권</li>
@@ -796,12 +785,12 @@ button{font:inherit;}
           <p class="pnote">본품 구성·카드 조건은 전화 상담으로 안내해 드립니다</p>
         </article>
 
-        <article class="pcard is-best" data-cat="bulk">
+        <article class="pcard is-featured" data-cat="bulk">
           <div class="pcard-top">
-            <span class="pbadge b-wine">체험 후 VIP 베스트</span>
+            <span class="pbadge b-wine">체험 후 3+1 구성</span>
           </div>
           <h3 class="pname">본품 3달분(270포) <span class="plus">+</span> 1박스(90포)</h3>
-          <p class="pdesc">체험을 마치고 꾸준히 이어 가시는 분들이 가장 많이 찾는 구성이에요.</p>
+          <p class="pdesc">체험을 마치고 꾸준히 이어 가시는 분들을 위한 구성이에요.</p>
           <div class="pprice">
             <p class="pnow"><strong>990,000원</strong></p>
           </div>
@@ -839,10 +828,10 @@ button{font:inherit;}
 
         <article class="pcard" data-cat="bulk">
           <div class="pcard-top">
-            <span class="pbadge b-soft">장기 실속</span>
+            <span class="pbadge b-soft">장기 구성</span>
           </div>
           <h3 class="pname">본품 540포</h3>
-          <p class="pdesc">가족과 함께 오래 챙겨 드리는 장기 실속 구성이에요.</p>
+          <p class="pdesc">가족과 함께 오래 챙겨 드리는 장기 구성이에요.</p>
           <div class="pprice">
             <p class="pnow"><strong>1,800,000원</strong></p>
           </div>
