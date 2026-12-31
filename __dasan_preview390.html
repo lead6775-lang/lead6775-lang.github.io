@@ -7,7 +7,7 @@ var q=new URLSearchParams(location.search), ys=(q.get('ys')||'0').split(',').map
 var row=document.getElementById('row'), st=document.getElementById('st'), ready=[];
 ys.forEach(function(y,i){
   var f=document.createElement('iframe');
-  f.src='./dasan-preview/index.html?v=m390_'+i;
+  f.src='./dasan-preview/index.html?cb='+Date.now()+'_'+i;
   f.title='mobile preview '+i;
   f.addEventListener('load', function(){
     setTimeout(function(){
