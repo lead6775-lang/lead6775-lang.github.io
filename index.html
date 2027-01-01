@@ -293,6 +293,109 @@ button{font:inherit;}
   .care-btns .btn{flex:0 0 auto; min-width:180px;}
 }
 
+/* ---------- 돈이 되는 건강한 일상 · 100부작 시리즈 ---------- */
+.sec-daily{
+  background:
+    radial-gradient(58% 52% at 0% 0%, rgba(158,27,47,.06) 0%, rgba(158,27,47,0) 70%),
+    radial-gradient(58% 52% at 100% 100%, rgba(181,130,48,.13) 0%, rgba(181,130,48,0) 70%),
+    linear-gradient(180deg, #FFFFFF 0%, #FBF6EA 16%, #FBF6EA 84%, #FFFFFF 100%);
+}
+@media (prefers-color-scheme: dark){
+  .sec-daily{background:
+    radial-gradient(58% 52% at 0% 0%, rgba(196,42,65,.14) 0%, rgba(196,42,65,0) 70%),
+    radial-gradient(58% 52% at 100% 100%, rgba(214,165,82,.12) 0%, rgba(214,165,82,0) 70%),
+    linear-gradient(180deg, #111317 0%, #1B1712 16%, #1B1712 84%, #111317 100%);}
+}
+.d100-eyebrow{
+  display:inline-block; margin:0 0 10px; padding:5px 14px; border-radius:999px;
+  background:var(--wine-soft); color:var(--wine-ink); border:1px solid var(--wine-line);
+  font-size:14.5px; font-weight:800; letter-spacing:.01em; line-height:1.4;
+}
+.d100-slogan{
+  display:inline-block; margin:14px 0 2px; padding:10px 20px; border-radius:999px;
+  background:var(--bg); border:1.5px solid var(--gold-line); box-shadow:var(--shadow-s);
+  font-size:clamp(17px, 4.4vw, 21px); font-weight:800; line-height:1.45; letter-spacing:-.02em;
+  color:var(--gold-ink);
+}
+.d100-roadmap{
+  list-style:none; margin:22px 0 0; padding:0;
+  display:grid; grid-template-columns:minmax(0,1fr); gap:12px;
+}
+@media (min-width:820px){
+  .d100-roadmap{grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px; margin-top:28px;}
+}
+.d100-part{
+  display:flex; flex-direction:column; min-width:0;
+  background:var(--bg); border:1px solid var(--gold-line); border-radius:var(--r-lg);
+  padding:20px 18px 18px; box-shadow:var(--shadow-s);
+}
+@media (min-width:820px){ .d100-part{padding:24px 24px 22px;} }
+.d100-part-top{display:flex; align-items:center; gap:10px; flex-wrap:wrap;}
+.d100-no{
+  display:inline-flex; align-items:center; justify-content:center; min-width:52px; height:32px; padding:0 12px;
+  border-radius:999px; background:var(--wine); color:#FFFFFF; font-size:15px; font-weight:800; line-height:1;
+  box-shadow:0 5px 12px rgba(158,27,47,.20);
+}
+.d100-ep{
+  display:inline-block; padding:4px 11px; border-radius:8px;
+  background:var(--gold-soft); border:1px solid var(--gold-line); color:var(--gold-ink);
+  font-size:13.5px; font-weight:800; line-height:1.45; font-variant-numeric:tabular-nums; letter-spacing:.01em;
+}
+.d100-part-title{
+  margin:12px 0 0; font-size:clamp(20px, 4.8vw, 23px); font-weight:800; line-height:1.36;
+  letter-spacing:-.025em; color:var(--ink); word-break:keep-all;
+}
+.d100-part-desc{margin:8px 0 0; font-size:16px; line-height:1.68; color:var(--ink-2); font-weight:600;}
+.d100-total{
+  margin-top:16px; padding:18px 16px; text-align:center;
+  background:var(--wine-soft); border:1.5px solid var(--wine-line); border-radius:var(--r-lg);
+  box-shadow:var(--shadow-s);
+}
+@media (min-width:820px){ .d100-total{margin-top:20px; padding:22px 24px;} }
+.d100-total-kicker{margin:0; font-size:13.5px; font-weight:800; letter-spacing:.02em; color:var(--wine-ink); line-height:1.5;}
+.d100-total-line{margin:6px 0 0; font-size:clamp(17px, 4.4vw, 22px); font-weight:800; line-height:1.5; letter-spacing:-.02em; color:var(--ink);}
+.d100-total-line strong{color:var(--wine); font-size:1.18em; font-weight:800; font-variant-numeric:tabular-nums; white-space:nowrap;}
+.d100-total-warn{display:inline-block; font-size:.72em; font-weight:700; color:var(--muted); white-space:nowrap;}
+.d100-pilots{margin-top:16px;}
+.d100-pilots-head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; justify-content:center; text-align:center;}
+.d100-pilots-head h3{margin:0; font-size:clamp(18px, 4.4vw, 21px); font-weight:800; letter-spacing:-.02em; color:var(--ink);}
+.d100-pilots-head p{margin:0; font-size:13.5px; font-weight:700; color:var(--gold-ink);}
+.d100-pilot-grid{list-style:none; margin:12px 0 0; padding:0; display:grid; grid-template-columns:minmax(0,1fr); gap:10px;}
+@media (min-width:560px){ .d100-pilot-grid{grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px;} }
+@media (min-width:1020px){ .d100-pilot-grid{grid-template-columns:repeat(4, minmax(0,1fr)); gap:14px;} }
+.d100-pilot{
+  display:flex; flex-direction:column; gap:6px; min-width:0;
+  background:var(--bg); border:1px dashed var(--gold-line); border-radius:var(--r);
+  padding:14px 14px 13px;
+}
+.d100-pilot-top{display:flex; align-items:center; gap:8px; flex-wrap:wrap;}
+.d100-pilot-ep{display:inline-block; padding:2px 9px; border-radius:999px; background:var(--wine); color:#FFFFFF; font-size:12.5px; font-weight:800; line-height:1.5; font-variant-numeric:tabular-nums;}
+.d100-pilot-tag{display:inline-block; padding:2px 8px; border-radius:999px; background:var(--gold-soft); border:1px solid var(--gold-line); color:var(--gold-ink); font-size:12px; font-weight:800; line-height:1.5;}
+.d100-pilot-title{margin:0; font-size:15.5px; font-weight:800; line-height:1.48; letter-spacing:-.015em; color:var(--ink); word-break:keep-all;}
+.d100-pilot-val{margin:auto 0 0; padding-top:6px; font-size:16.5px; font-weight:800; line-height:1.4; color:var(--wine-ink); font-variant-numeric:tabular-nums;}
+.d100-pilot-val small{display:block; font-size:12px; font-weight:600; color:var(--muted);}
+.d100-pilot-fine{margin:10px 0 0; text-align:center; font-size:12.5px; line-height:1.6; color:var(--muted);}
+.d100-status{margin:18px 0 0; text-align:center; font-size:14px; line-height:1.62; color:var(--muted);}
+@media (min-width:820px){ .d100-status{margin-top:24px; font-size:14.5px;} }
+.d100-shorts{
+  margin-top:14px; padding:20px 16px 18px;
+  background:var(--gold-soft); border:1.5px solid var(--gold-line); border-radius:var(--r-lg);
+  box-shadow:var(--shadow-s);
+}
+@media (min-width:820px){ .d100-shorts{margin-top:16px; padding:24px 24px 22px;} }
+.d100-shorts .chips-head{justify-content:center; text-align:center;}
+.d100-shorts .chips-head h3{font-size:clamp(19px, 4.6vw, 22px);}
+.d100-shorts .chips{margin-top:14px; gap:10px; justify-content:center;}
+.d100-more{display:flex; justify-content:center; margin-top:18px;}
+.d100-all{width:100%; max-width:480px; min-height:50px; font-size:16px; background:var(--bg);}
+@media (min-width:820px){ .d100-all{width:auto; max-width:none; font-size:16.5px;} }
+.d100-fine{
+  margin-top:22px; padding:16px 18px; border-radius:var(--r);
+  background:var(--soft); border:1px solid var(--line);
+}
+.d100-fine p{margin:0; font-size:13.5px; line-height:1.68; color:var(--muted);}
+.d100-fine p + p{margin-top:6px;}
+
 /* ---------- 공통 섹션 ---------- */
 .section{padding-top:44px; padding-bottom:44px;}
 @media (min-width:860px){ .section{padding-top:66px; padding-bottom:66px;} }
@@ -715,6 +818,7 @@ button{font:inherit;}
     <a class="brand" href="#top">이영란 <b>코치 몰</b></a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#care">일상 케어</a>
+      <a href="#daily100">일상 100가지</a>
       <a href="#products" data-tab="trial">5일 체험 구성</a>
       <a href="#products" data-tab="bulk">본품 구성</a>
       <a href="#routine">섭취법</a>
@@ -821,6 +925,112 @@ button{font:inherit;}
             문자 문의
           </a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 돈이 되는 건강한 일상 · 100부작 시리즈 -->
+  <section class="section sec-daily" id="daily100" aria-labelledby="daily100-title">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="d100-eyebrow">50~80대 매일 실천 · 100부작 시리즈</p>
+        <h2 id="daily100-title">돈이 되는 <span class="em">건강한 일상</span></h2>
+        <p class="d100-slogan">“바빠도 가장 비싼 나부터 챙기자!”</p>
+        <p class="sec-sub">아침 기상부터 밤 취침까지 매일 하는 작은 습관의 가치를 생활 눈높이에서 쉽게 풀어 주는 100부작 영상관입니다. 새 영상이 공개될 때마다 이 자리에 차례로 채워집니다.</p>
+      </div>
+
+      <ol class="d100-roadmap" aria-label="100부작 4부 구성">
+        <li class="d100-part">
+          <div class="d100-part-top">
+            <span class="d100-no">1부</span>
+            <span class="d100-ep">EP.001~030</span>
+          </div>
+          <h3 class="d100-part-title">하루 루틴</h3>
+          <p class="d100-part-desc">따뜻한 물 한 잔, 10분 가벼운 운동, 손 마사지 등 매일 반복하는 기본 생활 습관</p>
+        </li>
+        <li class="d100-part">
+          <div class="d100-part-top">
+            <span class="d100-no">2부</span>
+            <span class="d100-ep">EP.031~055</span>
+          </div>
+          <h3 class="d100-part-title">뇌·신경·감각·기도</h3>
+          <p class="d100-part-desc">감각 깨우기, 듣기·쓰기·말하기 3단계, 마음을 다스리는 감사·기도 루틴</p>
+        </li>
+        <li class="d100-part">
+          <div class="d100-part-top">
+            <span class="d100-no">3부</span>
+            <span class="d100-ep">EP.056~085</span>
+          </div>
+          <h3 class="d100-part-title">직업군별 일상</h3>
+          <p class="d100-part-desc">식당·운전·배달·요양·경비·마트·자영업·주부·농사 등 일터 맞춤 관리 팁</p>
+        </li>
+        <li class="d100-part">
+          <div class="d100-part-top">
+            <span class="d100-no">4부</span>
+            <span class="d100-ep">EP.086~100</span>
+          </div>
+          <h3 class="d100-part-title">계절·연령·가족</h3>
+          <p class="d100-part-desc">계절 변화와 연령대, 온 가족이 함께 챙기는 건강 습관 스페셜</p>
+        </li>
+      </ol>
+
+      <div class="d100-total" role="note">
+        <p class="d100-total-kicker">EP.100 · 하루 총합 영수증</p>
+        <p class="d100-total-line">하루 30개 루틴 합계 · 참고용 추정 가치 <strong>60,040원</strong> <span class="d100-total-warn">(실제 수입 아님)</span></p>
+      </div>
+
+      <div class="d100-pilots">
+        <div class="d100-pilots-head">
+          <h3>제작 예정 파일럿 미리보기</h3>
+          <p>제작 예정 · 참고용 추정 가치</p>
+        </div>
+        <ul class="d100-pilot-grid">
+          <li class="d100-pilot">
+            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.001</span><span class="d100-pilot-tag">제작 예정</span></div>
+            <p class="d100-pilot-title">05:50 물 한 잔</p>
+            <p class="d100-pilot-val">1,200원 <small>참고용 추정 가치</small></p>
+          </li>
+          <li class="d100-pilot">
+            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.056</span><span class="d100-pilot-tag">제작 예정</span></div>
+            <p class="d100-pilot-title">식당 이모님 3분 허리 스트레칭</p>
+            <p class="d100-pilot-val">2,100원 <small>참고용 추정 가치</small></p>
+          </li>
+          <li class="d100-pilot">
+            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.061</span><span class="d100-pilot-tag">제작 예정</span></div>
+            <p class="d100-pilot-title">택시기사 첫 손님 전 3분 스트레칭</p>
+            <p class="d100-pilot-val">2,100원 <small>참고용 추정 가치</small></p>
+          </li>
+          <li class="d100-pilot">
+            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.100</span><span class="d100-pilot-tag">제작 예정</span></div>
+            <p class="d100-pilot-title">하루 총합 영수증 (30개 루틴)</p>
+            <p class="d100-pilot-val">60,040원 <small>참고용 추정 가치</small></p>
+          </li>
+        </ul>
+        <p class="d100-pilot-fine">※ 모든 금액은 참고용 추정 가치이며 실제 수입이 아닙니다.</p>
+      </div>
+
+      <p class="d100-status">※ 100부작 마스터 기획안은 순차 제작·공개 예정이며, 아래 영상은 지금 바로 보실 수 있는 선공개 건강 습관 영상입니다.</p>
+
+      <div class="d100-shorts">
+        <div class="chips-head">
+          <h3>바로 보는 추천 영상</h3>
+        </div>
+        <div class="chips">
+          <a class="chip" href="https://youtube.com/shorts/Prci6JdxvgY" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>2027 한복 새해 인사</a>
+          <a class="chip" href="https://youtube.com/shorts/jY4AZrOfrL0" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>아침 3곳 손가락 루틴</a>
+          <a class="chip" href="https://youtube.com/shorts/4R-L4Ggd1bQ" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>손바닥 투명 장기 30초</a>
+          <a class="chip" href="https://youtube.com/shorts/jYaUDv36lpg" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>과일주스·액상과당 체크</a>
+          <a class="chip" href="https://youtube.com/shorts/0zdMtA_bgMA" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>만성 통증·뇌 회로</a>
+          <a class="chip" href="https://youtube.com/shorts/jRyCxKXj9os" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>실화 6편 · 기억력 0점→금메달</a>
+        </div>
+        <div class="d100-more">
+          <a class="btn btn-line d100-all" href="https://www.youtube.com/channel/UC5fS0SA-ULA2xqHyAzgTVzg" target="_blank" rel="noopener noreferrer">전체 영상 보러 가기 (땃두릅관절연구소) <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></a>
+        </div>
+      </div>
+
+      <div class="d100-fine" role="note" aria-label="참고 안내">
+        <p>※ ‘돈이 되는 일상’의 가치 환산은 생활 습관의 소중함을 이해하기 돕기 위한 참고용 추정 표현이며, 실제 수익이나 의료비를 보장하지 않습니다.</p>
+        <p>※ 본 콘텐츠는 일상 건강 관리 정보이며 의학적 진단·처방을 대신하지 않습니다. 증상이 지속되면 전문의와 상담하세요.</p>
       </div>
     </div>
   </section>
