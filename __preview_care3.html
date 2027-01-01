@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>care3 preview (temp)</title>
+<style>
+  html,body{margin:0;padding:0;min-height:100%;background:#6f7680;}
+  #stage{display:flex;justify-content:center;align-items:flex-start;min-height:100vh;}
+  iframe{border:0;display:block;background:#fff;}
+  #note{position:fixed;left:8px;top:6px;z-index:5;font:600 12px/1.4 monospace;color:#fff;background:rgba(0,0,0,.72);padding:3px 7px;border-radius:5px;}
+</style>
+</head>
+<body>
+<div id="note">LOADING</div>
+<div id="stage"></div>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var w = parseInt(q.get('w') || '1280', 10);
+  var h = parseInt(q.get('h') || '945', 10);
+  var gap = parseInt(q.get('gap') || '16', 10);   /* sticky header 아래 여백 */
+  var y = q.get('y');                              /* y를 직접 주면 그 위치로 (섹션 상단 기준 아님) */
+  var mode = q.get('mode') || 'section';           /* section: 섹션 상단을 헤더 아래로 | bottom: 섹션 하단을 뷰포트 아래로 */
+  var f = document.createElement('iframe');
+  f.id = 'frame'; f.width = w; f.height = h; f.src = '/?p=care3';
+  f.addEventListener('load', function(){
+    setTimeout(function(){
+      try{
+        var d = f.contentDocument, ww = f.contentWindow;
+        d.documentElement.style.scrollBehavior = 'auto';
+        var care = d.getElementById('care');
+        var hd = d.querySelector('.hd').getBoundingClientRect().height;
+        var top = Math.round(care.getBoundingClientRect().top + ww.pageYOffset);
+        var ch = Math.round(care.getBoundingClientRect().height);
+        var max = d.documentElement.scrollHeight - ww.innerHeight;
+        var target;
+        if (y !== null) target = parseInt(y, 10);
+        else if (mode === 'bottom') target = top + ch - ww.innerHeight + 24;
+        else target = top - hd - gap;
+        target = Math.max(0, Math.min(max, Math.round(target)));
+        ww.scrollTo(0, target);
+        var nav = d.querySelector('.nav');
+        var call = d.querySelector('.hd-call').getBoundingClientRect();
+        var navR = d.querySelector('.nav a:last-child').getBoundingClientRect();
+        var cardR = d.querySelector('.care-card').getBoundingClientRect();
+        document.getElementById('note').textContent =
+          'READY w=' + w + ' h=' + h + ' scrollY=' + Math.round(ww.scrollY) +
+          ' careTop=' + top + ' careH=' + ch + ' hdH=' + Math.round(hd) +
+          ' docSW=' + d.documentElement.scrollWidth + ' innerW=' + ww.innerWidth +
+          ' navCW=' + nav.clientWidth + ' navSW=' + nav.scrollWidth +
+          ' navLastR=' + Math.round(navR.right) + ' callL=' + Math.round(call.left) +
+          ' cardW=' + Math.round(cardR.width);
+      }catch(e){ document.getElementById('note').textContent = 'ERR ' + e.message; }
+    }, 900);
+  });
+  document.getElementById('stage').appendChild(f);
+})();
+</script>
+</body>
+</html>
