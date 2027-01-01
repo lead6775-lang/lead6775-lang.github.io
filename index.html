@@ -164,11 +164,16 @@ button{font:inherit;}
 @media (min-width:920px){
   .hd-in{
     grid-template-columns:auto minmax(0,1fr) auto; grid-template-areas:"brand nav call";
-    column-gap:28px; padding-top:12px; padding-bottom:12px;
+    column-gap:20px; padding-top:12px; padding-bottom:12px;
   }
-  .nav{justify-content:center; gap:6px; overflow:visible; margin:0; padding:0;}
-  .nav a{font-size:16.5px; padding:8px 16px;}
+  .nav{justify-content:center; gap:2px; overflow:visible; margin:0; padding:0;}
+  .nav a{font-size:16px; padding:8px 10px;}
   .hd-call{font-size:16px; padding:8px 18px; min-height:48px;}
+}
+@media (min-width:1120px){
+  .hd-in{column-gap:28px;}
+  .nav{gap:6px;}
+  .nav a{font-size:16.5px; padding:8px 16px;}
 }
 @media (min-width:920px){ :root{--hd-pad:86px;} }
 
@@ -238,6 +243,54 @@ button{font:inherit;}
   .badges li{padding:18px 10px; flex-direction:row; gap:10px;}
   .badges strong{font-size:26px;}
   .badges span{font-size:15px; text-align:left;}
+}
+
+/* ---------- 일상 케어 3가지 안내 ---------- */
+.sec-care{
+  background:
+    radial-gradient(60% 60% at 100% 0%, rgba(181,130,48,.10) 0%, rgba(181,130,48,0) 70%),
+    linear-gradient(180deg, #FFFFFF 0%, #FBF8F4 16%, #FBF8F4 84%, #FFFFFF 100%);
+}
+@media (prefers-color-scheme: dark){
+  .sec-care{background:
+    radial-gradient(60% 60% at 100% 0%, rgba(214,165,82,.10) 0%, rgba(214,165,82,0) 70%),
+    linear-gradient(180deg, #111317 0%, #191416 16%, #191416 84%, #111317 100%);}
+}
+.care-grid{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:minmax(0,1fr); gap:14px;}
+@media (min-width:860px){ .care-grid{grid-template-columns:repeat(3, minmax(0,1fr)); gap:20px;} }
+.care-card{
+  display:flex; flex-direction:column; min-width:0;
+  background:var(--bg); border:1px solid var(--gold-line); border-radius:var(--r-lg);
+  padding:22px 18px 20px; box-shadow:var(--shadow-s);
+}
+@media (min-width:860px){ .care-card{padding:26px 22px 24px;} }
+.care-top{display:flex; align-items:center; gap:12px;}
+.care-no{
+  flex:0 0 auto; width:42px; height:42px; border-radius:50%; display:grid; place-items:center;
+  background:var(--wine); color:#FFFFFF; font-size:18px; font-weight:800; line-height:1;
+  font-variant-numeric:tabular-nums; box-shadow:0 6px 14px rgba(158,27,47,.22);
+}
+.care-name{margin:0; font-size:clamp(20px, 5vw, 22px); font-weight:800; line-height:1.36; letter-spacing:-.025em; color:var(--ink); word-break:keep-all;}
+.care-lead{flex:1 1 auto; margin:14px 0 0; font-size:16.5px; line-height:1.72; color:var(--ink-2); font-weight:600;}
+.care-point{
+  display:flex; align-items:flex-start; gap:8px; margin:16px 0 0; padding-top:14px;
+  border-top:1px dashed var(--gold-line);
+  font-size:16px; line-height:1.62; color:var(--wine-ink); font-weight:700;
+}
+.care-check{flex:0 0 auto; width:21px; height:21px; margin-top:.18em; color:var(--gold);}
+.care-fine{margin:12px 0 0; text-align:center; font-size:13.5px; line-height:1.6; color:var(--muted);}
+.care-cta{
+  margin-top:20px; padding:20px 16px; text-align:center;
+  background:var(--gold-soft); border:1.5px solid var(--gold-line); border-radius:var(--r-lg);
+}
+.care-note{margin:0; font-size:16px; font-weight:700; line-height:1.62; color:var(--gold-ink);}
+.care-note b{color:var(--wine-ink); font-weight:800; white-space:nowrap;}
+.care-btns{display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:14px;}
+.care-btns .btn{flex:1 1 190px; max-width:300px; min-height:54px; font-size:17px;}
+@media (min-width:860px){
+  .care-cta{display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 28px; text-align:left;}
+  .care-btns{flex:0 0 auto; margin-top:0;}
+  .care-btns .btn{flex:0 0 auto; min-width:180px;}
 }
 
 /* ---------- 공통 섹션 ---------- */
@@ -661,6 +714,7 @@ button{font:inherit;}
   <div class="wrap hd-in">
     <a class="brand" href="#top">이영란 <b>코치 몰</b></a>
     <nav class="nav" aria-label="주요 메뉴">
+      <a href="#care">일상 케어</a>
       <a href="#products" data-tab="trial">5일 체험 구성</a>
       <a href="#products" data-tab="bulk">본품 구성</a>
       <a href="#routine">섭취법</a>
@@ -704,6 +758,70 @@ button{font:inherit;}
         <li><strong>금 6·은 1</strong><span>국기원 포함 메달</span></li>
         <li><strong>공동저자</strong><span>SNS마케팅 도서</span></li>
       </ul>
+    </div>
+  </section>
+
+  <!-- 일상 케어 3가지 안내 -->
+  <section class="section sec-care" id="care" aria-labelledby="care-title">
+    <div class="wrap">
+      <div class="sec-head center">
+        <h2 id="care-title">일상 케어 <span class="em">3가지 안내</span></h2>
+        <p class="sec-sub">8년 힐링센터 운영 경력으로, 혼자 챙기기 버거운 일상을 곁에서 함께 돕습니다</p>
+      </div>
+
+      <ol class="care-grid">
+        <li class="care-card">
+          <div class="care-top">
+            <span class="care-no" aria-hidden="true">1</span>
+            <h3 class="care-name">식사 · 영양 상담</h3>
+          </div>
+          <p class="care-lead">영양사와 함께 일상 식단·식습관을 꼼꼼히 살펴 드립니다.</p>
+          <p class="care-point">
+            <svg class="care-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.9 12.3l2.9 2.9 5.4-6.1"/></svg>
+            <span>어르신 눈높이에 맞춘 쉬운 식사 방향 안내</span>
+          </p>
+        </li>
+
+        <li class="care-card">
+          <div class="care-top">
+            <span class="care-no" aria-hidden="true">2</span>
+            <h3 class="care-name">맞춤 운동 코칭</h3>
+          </div>
+          <p class="care-lead">8년 힐링센터 운영 경력과 운동 코칭 경험을 바탕으로 일상 속 가벼운 움직임 루틴을 안내합니다.</p>
+          <p class="care-point">
+            <svg class="care-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.9 12.3l2.9 2.9 5.4-6.1"/></svg>
+            <span>무리 없는 자세·관절 습관부터 차근차근 함께 챙깁니다.</span>
+          </p>
+        </li>
+
+        <li class="care-card">
+          <div class="care-top">
+            <span class="care-no" aria-hidden="true">3</span>
+            <h3 class="care-name">병원 후 보험 청구 절차 도움</h3>
+          </div>
+          <p class="care-lead">혼자 병원 다녀오신 뒤 서류 준비나 접수 절차가 막막하신 어르신을 곁에서 도와드립니다.</p>
+          <p class="care-point">
+            <svg class="care-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.9 12.3l2.9 2.9 5.4-6.1"/></svg>
+            <span>필요 서류 확인과 청구 접수 절차를 함께 안내해 드립니다.</span>
+          </p>
+        </li>
+      </ol>
+
+      <p class="care-fine">※ 보험금 지급 여부와 금액은 보험사 약관에 따라 결정됩니다.</p>
+
+      <div class="care-cta">
+        <p class="care-note">전화 한 통으로 편하게 여쭤보세요 · <b>이영란 건강코치 010-3039-3435</b></p>
+        <div class="care-btns">
+          <a class="btn btn-wine" href="tel:01030393435">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.35 1.79.68 2.64a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.44-1.25a2 2 0 0 1 2.11-.45c.85.33 1.74.56 2.64.68A2 2 0 0 1 22 16.92z"/></svg>
+            전화 상담
+          </a>
+          <a class="btn btn-call" href="sms:01030393435">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+            문자 문의
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 
