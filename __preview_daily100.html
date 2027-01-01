@@ -26,6 +26,9 @@
   f.addEventListener("load", function(){
     try{
       var win = f.contentWindow, doc = f.contentDocument;
+      var st = doc.createElement("style");
+      st.textContent = "html{scrollbar-width:none;} ::-webkit-scrollbar{width:0;height:0;display:none;}";
+      doc.head.appendChild(st);
       if (y !== null){ win.scrollTo(0, parseInt(y, 10)); return; }
       var el = doc.getElementById(t);
       if (el){
