@@ -29,6 +29,11 @@
       var st = doc.createElement("style");
       st.textContent = "html{scrollbar-width:none;} ::-webkit-scrollbar{width:0;height:0;display:none;}";
       doc.head.appendChild(st);
+      if (q.get("hb") === "1") {
+        var st2 = doc.createElement("style");
+        st2.textContent = ".bottombar{display:none !important;}";
+        doc.head.appendChild(st2);
+      }
       var target = y !== null ? parseInt(y, 10) : Math.max(0, (doc.getElementById(t) || doc.body).getBoundingClientRect().top + win.scrollY - off);
       win.scrollTo(0, target);
       setTimeout(function(){
