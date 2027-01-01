@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>hero preview (temp)</title>
+<style>
+  html,body{margin:0;padding:0;min-height:100%;background:#6f7680;}
+  #wrap{display:flex;justify-content:flex-start;align-items:flex-start;}
+  iframe{border:0;display:block;background:#fff;}
+  #note{position:fixed;right:8px;bottom:6px;z-index:5;font:600 12px/1.4 monospace;color:#fff;background:rgba(0,0,0,.72);padding:3px 7px;border-radius:5px;}
+</style>
+</head>
+<body>
+<div id="wrap"></div>
+<div id="note">LOADING</div>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var w = parseInt(q.get('w') || '1280', 10);
+  var h = parseInt(q.get('h') || '900', 10);
+  var f = document.createElement('iframe');
+  f.id = 'frame'; f.width = w; f.height = h; f.src = '/?p=hero';
+  f.addEventListener('load', function(){
+    setTimeout(function(){
+      try{
+        var d = f.contentDocument, ww = f.contentWindow;
+        d.documentElement.style.scrollBehavior = 'auto';
+        ww.scrollTo(0, 0);
+        var img = d.querySelector('.hero-photo img');
+        var r = img.getBoundingClientRect();
+        var hd = d.querySelector('.hd');
+        document.getElementById('note').textContent =
+          'READY w=' + w + ' h=' + h +
+          ' img=' + Math.round(r.width) + 'x' + Math.round(r.height) +
+          ' nat=' + img.naturalWidth + 'x' + img.naturalHeight +
+          ' docSW=' + d.documentElement.scrollWidth + ' innerW=' + ww.innerWidth +
+          ' hdH=' + (hd ? Math.round(hd.getBoundingClientRect().height) : -1);
+      }catch(e){ document.getElementById('note').textContent = 'ERR ' + e.message; }
+    }, 1000);
+  });
+  document.getElementById('wrap').appendChild(f);
+})();
+</script>
+</body>
+</html>
