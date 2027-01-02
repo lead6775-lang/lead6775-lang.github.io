@@ -776,6 +776,11 @@ button{font:inherit;}
 @media (max-width:480px){ .faq-a-inner p{padding-left:42px; padding-right:8px;} }
 
 
+/* ---------- 히어로 H1: 860~939px에서 두 줄 유지 ---------- */
+@media (min-width:860px) and (max-width:939px){
+  .hero h1{font-size:clamp(30px, 4.4vw, 40px);}
+}
+
 /* ---------- 히어로 공유 버튼 ---------- */
 .hero-share{display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:8px 12px; margin-top:14px;}
 .hero-share .btn{min-height:48px; padding:8px 18px; font-size:16px;}
