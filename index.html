@@ -669,7 +669,7 @@ button{font:inherit;}
 .yt-desc{margin:0; font-size:16px; line-height:1.66; color:var(--ink-2);}
 .yt-btn{margin-top:auto;}
 .yt-feature{
-  grid-column:1 / -1; color:#FFFFFF; border-color:transparent;
+  display:flex; flex-direction:column; gap:10px; color:#FFFFFF; border-color:transparent;
   background:
     radial-gradient(80% 90% at 94% 0%, rgba(226,81,47,.40) 0%, rgba(226,81,47,0) 62%),
     linear-gradient(150deg, #6E1222 0%, #9E1B2F 56%, #5A0E1A 100%);
@@ -775,6 +775,85 @@ button{font:inherit;}
 .faq-a-inner p{margin:0; padding:0 34px 20px 42px; font-size:16.5px; line-height:1.78; color:var(--ink-2);}
 @media (max-width:480px){ .faq-a-inner p{padding-left:42px; padding-right:8px;} }
 
+
+/* ---------- 히어로 공유 버튼 ---------- */
+.hero-share{display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:8px 12px; margin-top:14px;}
+.hero-share .btn{min-height:48px; padding:8px 18px; font-size:16px;}
+.hero-share-note{margin:0; font-size:14px; line-height:1.5; color:var(--muted);}
+@media (min-width:860px){
+  .hero-share{justify-content:flex-start;}
+}
+
+/* ---------- 신뢰 핵심: 산화질소 · 특허 · 30년 실화 ---------- */
+.sec-trust{
+  background:
+    radial-gradient(58% 52% at 100% 0%, rgba(181,130,48,.10) 0%, rgba(181,130,48,0) 70%),
+    linear-gradient(180deg, #FFFFFF 0%, #FBF8F4 20%, #FBF8F4 82%, #FFFFFF 100%);
+}
+@media (prefers-color-scheme: dark){
+  .sec-trust{background:
+    radial-gradient(58% 52% at 100% 0%, rgba(214,165,82,.10) 0%, rgba(214,165,82,0) 70%),
+    linear-gradient(180deg, #111317 0%, #191416 20%, #191416 82%, #111317 100%);}
+}
+.trust-eyebrow{
+  display:inline-block; margin:0 0 10px; padding:5px 14px; border-radius:999px;
+  background:var(--wine-soft); color:var(--wine-ink); border:1px solid var(--wine-line);
+  font-size:14.5px; font-weight:800; letter-spacing:.01em; line-height:1.4;
+}
+.trust-grid{display:grid; grid-template-columns:minmax(0,1fr); gap:14px;}
+@media (min-width:860px){ .trust-grid{grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px;} }
+.trust-card{
+  display:flex; flex-direction:column; min-width:0;
+  background:var(--bg); border:1px solid var(--gold-line); border-radius:var(--r-lg);
+  padding:22px 18px 20px; box-shadow:var(--shadow-s);
+}
+@media (min-width:860px){ .trust-card{padding:26px 24px 24px;} }
+.trust-badge{align-self:flex-start; display:inline-block; padding:4px 12px; border-radius:999px; background:var(--wine); color:#FFFFFF; font-size:13.5px; font-weight:800; line-height:1.5;}
+.trust-story .trust-badge{background:var(--gold-soft); color:var(--gold-ink); border:1px solid var(--gold-line);}
+.trust-title{margin:12px 0 0; font-size:clamp(20px, 4.8vw, 23px); font-weight:800; line-height:1.38; letter-spacing:-.025em; color:var(--ink); word-break:keep-all;}
+.trust-lead{margin:10px 0 0; font-size:16.5px; line-height:1.7; color:var(--ink-2); font-weight:600;}
+.trust-lead b{color:var(--wine-ink); font-weight:800;}
+.trust-facts{margin:14px 0 0; border-top:1px dashed var(--gold-line);}
+.trust-facts > div{display:grid; grid-template-columns:88px minmax(0,1fr); gap:12px; padding:9px 0; border-bottom:1px solid var(--line);}
+.trust-facts > div:last-child{border-bottom:0;}
+.trust-facts dt{font-size:14px; font-weight:700; color:var(--muted); line-height:1.6;}
+.trust-facts dd{margin:0; font-size:16px; line-height:1.6; color:var(--ink); font-weight:600;}
+.trust-facts dd b{font-weight:800; color:var(--wine-ink); font-variant-numeric:tabular-nums; letter-spacing:.01em;}
+.trust-fine{margin:auto 0 0; padding-top:12px; font-size:13.5px; line-height:1.62; color:var(--muted);}
+.trust-list{list-style:none; margin:14px 0 0; padding:0; display:grid; gap:8px;}
+.trust-list li{position:relative; padding-left:16px; font-size:16px; line-height:1.62; color:var(--ink-2); font-weight:600;}
+.trust-list li::before{content:""; position:absolute; left:2px; top:.66em; width:6px; height:6px; border-radius:50%; background:var(--gold);}
+.trust-list b{color:var(--wine-ink); font-weight:800;}
+@media (max-width:520px){
+  .trust-facts > div{grid-template-columns:minmax(0,1fr); gap:2px; padding:8px 0;}
+}
+
+/* ---------- 통화 가능 시간 문자 예약 ---------- */
+.calltime{
+  margin:20px auto 0; max-width:780px; padding:18px 14px 16px; text-align:center;
+  border-radius:18px; background:rgba(255,255,255,.10); border:1px solid rgba(243,207,142,.45);
+}
+@media (min-width:860px){ .calltime{padding:22px 24px 20px;} }
+.calltime-title{margin:0; font-size:17px; font-weight:800; line-height:1.5; color:#FFFFFF;}
+.calltime-title b{color:#F3CF8E; font-weight:800;}
+.calltime-desc{margin:6px 0 0; font-size:14.5px; line-height:1.6; color:#F6E3E6;}
+.calltime-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px; margin-top:14px;}
+@media (min-width:640px){ .calltime-grid{grid-template-columns:repeat(4, minmax(0,1fr)); gap:10px;} }
+.calltime-btn{
+  display:flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:8px 10px;
+  border-radius:12px; background:#FFFFFF; color:var(--wine-dark); text-decoration:none;
+  font-size:16px; font-weight:800; line-height:1.3; box-shadow:0 6px 16px rgba(40,6,12,.22);
+  transition:transform .12s ease, background .2s ease;
+}
+.calltime-btn:hover{background:#FFF4F2;}
+.calltime-btn:active{transform:translateY(1px) scale(.995);}
+.calltime-btn:focus-visible{outline:3px solid #F3CF8E; outline-offset:2px;}
+.calltime-btn .ct-no{
+  flex:0 0 auto; display:grid; place-items:center; width:26px; height:26px; border-radius:50%;
+  background:var(--wine); color:#FFFFFF; font-size:14.5px; font-weight:800; line-height:1;
+  font-variant-numeric:tabular-nums;
+}
+
 /* ---------- 푸터 ---------- */
 .foot{background:#16181C; color:#B9C0CA; padding-top:34px; padding-bottom:38px;}
 @media (prefers-color-scheme: dark){ .foot{background:#0B0C0F; border-top:1px solid var(--line);} }
@@ -830,10 +909,10 @@ button{font:inherit;}
   <div class="wrap hd-in">
     <a class="brand" href="#top">이영란 <b>코치 몰</b></a>
     <nav class="nav" aria-label="주요 메뉴">
+      <a href="#products" data-tab="all">5일 체험·본품</a>
+      <a href="#trust">산화질소·실화</a>
       <a href="#care">일상 케어</a>
       <a href="#daily100">일상 100가지</a>
-      <a href="#products" data-tab="trial">5일 체험 구성</a>
-      <a href="#products" data-tab="bulk">본품 구성</a>
       <a href="#routine">섭취법</a>
       <a href="#media">상담·영상</a>
     </nav>
@@ -854,7 +933,7 @@ button{font:inherit;}
       </figure>
       <div class="hero-copy">
         <p class="hero-kicker">2027 정미년 · 한복으로 전하는 새해 인사</p>
-        <h1 id="hero-title">2027 정미년,<br><span class="hl">이영란 코치 몰</span></h1>
+        <h1 id="hero-title"><span class="hl">땃두릅 엔:오</span><br>이영란 코치 공식 안내관</h1>
         <p class="hero-sub">30년 건강관리 · 8년 힐링센터 운영,<br class="br-m"> 작은 습관을 직접 안내합니다</p>
         <div class="hero-cta">
           <a class="btn btn-wine" href="#products">5일 체험 26,000원 보기
@@ -866,6 +945,13 @@ button{font:inherit;}
           </a>
         </div>
         <p class="hero-note">본사 공식몰 동일 가격 안내 · 별도 할인 없음 · 전 구성 무료배송</p>
+        <div class="hero-share">
+          <button type="button" class="btn btn-call js-share">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+            가족·지인에게 공유하기
+          </button>
+          <p class="hero-share-note">주소 한 줄로 카카오톡·문자에 바로 보낼 수 있어요</p>
+        </div>
       </div>
     </div>
     <div class="wrap hero-badges-wrap">
@@ -875,186 +961,6 @@ button{font:inherit;}
         <li><strong>금 6·은 1</strong><span>국기원 포함 메달</span></li>
         <li><strong>공동저자</strong><span>SNS마케팅 도서</span></li>
       </ul>
-    </div>
-  </section>
-
-  <!-- 일상 케어 3가지 안내 -->
-  <section class="section sec-care" id="care" aria-labelledby="care-title">
-    <div class="wrap">
-      <div class="sec-head center">
-        <h2 id="care-title">일상 케어 <span class="em">3가지 안내</span></h2>
-        <p class="sec-sub">8년 힐링센터 운영 경력으로, 혼자 챙기기 버거운 일상을 곁에서 함께 돕습니다</p>
-      </div>
-
-      <ol class="care-grid">
-        <li class="care-card">
-          <div class="care-top">
-            <span class="care-no" aria-hidden="true">1</span>
-            <h3 class="care-name">식사 · 영양 상담</h3>
-          </div>
-          <p class="care-lead">영양사와 함께 일상 식단·식습관을 꼼꼼히 살펴 드립니다.</p>
-          <p class="care-point">
-            <svg class="care-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.9 12.3l2.9 2.9 5.4-6.1"/></svg>
-            <span>어르신 눈높이에 맞춘 쉬운 식사 방향 안내</span>
-          </p>
-        </li>
-
-        <li class="care-card">
-          <div class="care-top">
-            <span class="care-no" aria-hidden="true">2</span>
-            <h3 class="care-name">맞춤 운동 코칭</h3>
-          </div>
-          <p class="care-lead">8년 힐링센터 운영 경력과 운동 코칭 경험을 바탕으로 일상 속 가벼운 움직임 루틴을 안내합니다.</p>
-          <p class="care-point">
-            <svg class="care-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.9 12.3l2.9 2.9 5.4-6.1"/></svg>
-            <span>무리 없는 자세·관절 습관부터 차근차근 함께 챙깁니다.</span>
-          </p>
-        </li>
-
-        <li class="care-card">
-          <div class="care-top">
-            <span class="care-no" aria-hidden="true">3</span>
-            <h3 class="care-name">병원 후 보험 청구 절차 도움</h3>
-          </div>
-          <p class="care-lead">혼자 병원 다녀오신 뒤 서류 준비나 접수 절차가 막막하신 어르신을 곁에서 도와드립니다.</p>
-          <div class="care-foot">
-            <p class="care-point">
-              <svg class="care-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.9 12.3l2.9 2.9 5.4-6.1"/></svg>
-              <span>필요 서류 확인과 청구 접수 절차를 함께 안내해 드립니다.</span>
-            </p>
-            <div class="care-ins">
-              <p class="care-src">함께하는 김광자 보험·병원·생활 안내관</p>
-              <a class="btn btn-line care-ins-btn" href="https://jajaja0714.store/coach.html" target="_blank" rel="noopener noreferrer">보험바로청구 바로가기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></a>
-            </div>
-          </div>
-        </li>
-      </ol>
-
-      <p class="care-fine">※ 보험금 지급 여부와 금액은 보험사 약관에 따라 결정됩니다.</p>
-
-      <div class="care-cta">
-        <p class="care-note">전화 한 통으로 편하게 여쭤보세요 · <b>이영란 건강코치 010-3039-3435</b></p>
-        <div class="care-btns">
-          <a class="btn btn-wine" href="tel:01030393435">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.35 1.79.68 2.64a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.44-1.25a2 2 0 0 1 2.11-.45c.85.33 1.74.56 2.64.68A2 2 0 0 1 22 16.92z"/></svg>
-            전화 상담
-          </a>
-          <a class="btn btn-call" href="sms:01030393435">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
-            문자 문의
-          </a>
-          <a class="btn btn-line care-btn-ins" href="https://jajaja0714.store/coach.html" target="_blank" rel="noopener noreferrer">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
-            보험바로청구<span class="sr-only"> (새 창에서 열림)</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 돈이 되는 건강한 일상 · 100부작 시리즈 -->
-  <section class="section sec-daily" id="daily100" aria-labelledby="daily100-title">
-    <div class="wrap">
-      <div class="sec-head center">
-        <p class="d100-eyebrow">50~80대 매일 실천 · 100부작 시리즈</p>
-        <h2 id="daily100-title">돈이 되는 <span class="em">건강한 일상</span></h2>
-        <p class="d100-slogan">“바빠도 가장 비싼 나부터 챙기자!”</p>
-        <p class="sec-sub">아침 기상부터 밤 취침까지 매일 하는 작은 습관의 가치를 생활 눈높이에서 쉽게 풀어 주는 100부작 영상관입니다. 새 영상이 공개될 때마다 이 자리에 차례로 채워집니다.</p>
-      </div>
-
-      <ol class="d100-roadmap" aria-label="100부작 4부 구성">
-        <li class="d100-part">
-          <div class="d100-part-top">
-            <span class="d100-no">1부</span>
-            <span class="d100-ep">EP.001~030</span>
-          </div>
-          <h3 class="d100-part-title">하루 루틴</h3>
-          <p class="d100-part-desc">따뜻한 물 한 잔, 10분 가벼운 운동, 손 마사지 등 매일 반복하는 기본 생활 습관</p>
-        </li>
-        <li class="d100-part">
-          <div class="d100-part-top">
-            <span class="d100-no">2부</span>
-            <span class="d100-ep">EP.031~055</span>
-          </div>
-          <h3 class="d100-part-title">뇌·신경·감각·기도</h3>
-          <p class="d100-part-desc">감각 깨우기, 듣기·쓰기·말하기 3단계, 마음을 다스리는 감사·기도 루틴</p>
-        </li>
-        <li class="d100-part">
-          <div class="d100-part-top">
-            <span class="d100-no">3부</span>
-            <span class="d100-ep">EP.056~085</span>
-          </div>
-          <h3 class="d100-part-title">직업군별 일상</h3>
-          <p class="d100-part-desc">식당·운전·배달·요양·경비·마트·자영업·주부·농사 등 일터 맞춤 관리 팁</p>
-        </li>
-        <li class="d100-part">
-          <div class="d100-part-top">
-            <span class="d100-no">4부</span>
-            <span class="d100-ep">EP.086~100</span>
-          </div>
-          <h3 class="d100-part-title">계절·연령·가족</h3>
-          <p class="d100-part-desc">계절 변화와 연령대, 온 가족이 함께 챙기는 건강 습관 스페셜</p>
-        </li>
-      </ol>
-
-      <div class="d100-total" role="note">
-        <p class="d100-total-kicker">EP.100 · 하루 총합 영수증</p>
-        <p class="d100-total-line">하루 30개 루틴 합계 · 참고용 추정 가치 <strong>60,040원</strong> <span class="d100-total-warn">(실제 수입 아님)</span></p>
-      </div>
-
-      <div class="d100-pilots">
-        <div class="d100-pilots-head">
-          <h3>제작 예정 파일럿 미리보기</h3>
-          <p>제작 예정 · 참고용 추정 가치</p>
-        </div>
-        <ul class="d100-pilot-grid">
-          <li class="d100-pilot">
-            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.001</span><span class="d100-pilot-tag">제작 예정</span></div>
-            <p class="d100-pilot-title">05:50 물 한 잔</p>
-            <p class="d100-pilot-val">1,200원 <small>참고용 추정 가치</small></p>
-          </li>
-          <li class="d100-pilot">
-            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.056</span><span class="d100-pilot-tag">제작 예정</span></div>
-            <p class="d100-pilot-title">식당 이모님 3분 허리 스트레칭</p>
-            <p class="d100-pilot-val">2,100원 <small>참고용 추정 가치</small></p>
-          </li>
-          <li class="d100-pilot">
-            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.061</span><span class="d100-pilot-tag">제작 예정</span></div>
-            <p class="d100-pilot-title">택시기사 첫 손님 전 3분 스트레칭</p>
-            <p class="d100-pilot-val">2,100원 <small>참고용 추정 가치</small></p>
-          </li>
-          <li class="d100-pilot">
-            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.100</span><span class="d100-pilot-tag">제작 예정</span></div>
-            <p class="d100-pilot-title">하루 총합 영수증 (30개 루틴)</p>
-            <p class="d100-pilot-val">60,040원 <small>참고용 추정 가치</small></p>
-          </li>
-        </ul>
-        <p class="d100-pilot-fine">※ 모든 금액은 참고용 추정 가치이며 실제 수입이 아닙니다.</p>
-      </div>
-
-      <p class="d100-status">※ 100부작 마스터 기획안은 순차 제작·공개 예정이며, 아래 영상은 지금 바로 보실 수 있는 선공개 건강 습관 영상입니다.</p>
-
-      <div class="d100-shorts">
-        <div class="chips-head">
-          <h3>바로 보는 추천 영상</h3>
-        </div>
-        <div class="chips">
-          <a class="chip" href="https://youtube.com/shorts/Prci6JdxvgY" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>2027 한복 새해 인사</a>
-          <a class="chip" href="https://youtube.com/shorts/jY4AZrOfrL0" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>아침 3곳 손가락 루틴</a>
-          <a class="chip" href="https://youtube.com/shorts/4R-L4Ggd1bQ" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>손바닥 투명 장기 30초</a>
-          <a class="chip" href="https://youtube.com/shorts/jYaUDv36lpg" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>과일주스·액상과당 체크</a>
-          <a class="chip" href="https://youtube.com/shorts/0zdMtA_bgMA" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>만성 통증·뇌 회로</a>
-          <a class="chip" href="https://youtube.com/shorts/jRyCxKXj9os" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>실화 6편 · 기억력 0점→금메달</a>
-        </div>
-        <div class="d100-more">
-          <a class="btn btn-line d100-all" href="https://www.youtube.com/channel/UC5fS0SA-ULA2xqHyAzgTVzg" target="_blank" rel="noopener noreferrer">전체 영상 보러 가기 (땃두릅관절연구소) <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></a>
-        </div>
-      </div>
-
-      <div class="d100-fine" role="note" aria-label="참고 안내">
-        <p>※ ‘돈이 되는 일상’의 가치 환산은 생활 습관의 소중함을 이해하기 돕기 위한 참고용 추정 표현이며, 실제 수익이나 의료비를 보장하지 않습니다.</p>
-        <p>※ 본 콘텐츠는 일상 건강 관리 정보이며 의학적 진단·처방을 대신하지 않습니다. 증상이 지속되면 전문의와 상담하세요.</p>
-      </div>
     </div>
   </section>
 
@@ -1225,8 +1131,236 @@ button{font:inherit;}
     </div>
   </section>
 
+  <!-- 신뢰 핵심: 산화질소 · 특허 · 30년 실화 -->
+  <section class="section sec-trust" id="trust" aria-labelledby="trust-title">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="trust-eyebrow">산화질소 대사체 · 특허 등록 · 30년 실화</p>
+        <h2 id="trust-title">땃두릅 엔:오를 <span class="em">믿는 이유</span></h2>
+        <p class="sec-sub">천현수 박사 연구진의 발효 추출 특허, 그리고 30년을 견뎌 온 이영란 코치의 이야기를 함께 담았습니다.</p>
+      </div>
+
+      <div class="trust-grid">
+        <article class="trust-card">
+          <span class="trust-badge">산화질소 대사체 · 특허</span>
+          <h3 class="trust-title">천현수 박사 연구진의 발효 추출 · 특허 등록</h3>
+          <p class="trust-lead">질소 함유 천연물의 발효를 통한 <b>산화질소 대사체 고정화·안정화 기술</b>이 대한민국 특허로 등록되어 있습니다.</p>
+          <dl class="trust-facts">
+            <div><dt>특허 등록</dt><dd><b>KR102129038B1</b></dd></div>
+            <div><dt>등록 범위</dt><dd>한국·미국·일본·중국 등록</dd></div>
+            <div><dt>식품 유형</dt><dd>의약품이 아닌 액상 차류</dd></div>
+          </dl>
+          <p class="trust-fine">※ 본 제품은 의약품이 아닌 액상 차류입니다. 불편함이 이어지면 전문의와 상담하세요.</p>
+        </article>
+
+        <article class="trust-card trust-story">
+          <span class="trust-badge">이영란 코치 30년 실화</span>
+          <h3 class="trust-title">작은 생활 습관으로 다시 일어난 건강코치</h3>
+          <p class="trust-lead">30년 넘게 강직성 척추염을 겪고, 26년 전 몸 마비로 힘든 시간을 지나, 작은 생활 습관으로 다시 일어났습니다.</p>
+          <ul class="trust-list">
+            <li>국기원 금메달 1개 포함 전국 실버태권도 대회 <b>총 금 6개 · 은 1개</b></li>
+            <li>교원 지국장 경력 · 2,000권 서재</li>
+            <li>『누구나 쉽게 따라 하는 스마트폰 SNS마케팅』 공동저자</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 일상 케어 3가지 안내 -->
+  <section class="section sec-care" id="care" aria-labelledby="care-title">
+    <div class="wrap">
+      <div class="sec-head center">
+        <h2 id="care-title">일상 케어 <span class="em">3가지 안내</span></h2>
+        <p class="sec-sub">8년 힐링센터 운영 경력으로, 혼자 챙기기 버거운 일상을 곁에서 함께 돕습니다</p>
+      </div>
+
+      <ol class="care-grid">
+        <li class="care-card">
+          <div class="care-top">
+            <span class="care-no" aria-hidden="true">1</span>
+            <h3 class="care-name">식사 · 영양 상담</h3>
+          </div>
+          <p class="care-lead">요리·식단 담당 원서영 코치와 함께 · 1인분 10분 건강밥상 &amp; 재료 안 버리는 소분법</p>
+          <div class="care-foot">
+            <p class="care-point">
+              <svg class="care-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.9 12.3l2.9 2.9 5.4-6.1"/></svg>
+              <span>어르신 눈높이에 맞춘 쉬운 식사 방향 안내</span>
+            </p>
+            <div class="care-ins">
+              <p class="care-src">함께하는 원서영 코치 · 1인분 10분 건강밥상</p>
+              <a class="btn btn-line care-ins-btn" href="https://youtube.com/channel/UCX0Flp4kOcFnwiHtCZPb8Dw" target="_blank" rel="noopener noreferrer">돈이 되는 1인 건강밥상 보기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="care-card">
+          <div class="care-top">
+            <span class="care-no" aria-hidden="true">2</span>
+            <h3 class="care-name">맞춤 운동 코칭</h3>
+          </div>
+          <p class="care-lead">25년 태권도 지도자 · 시니어 무릎 운동 &amp; 건강한 생활 습관 코치 한영운</p>
+          <div class="care-foot">
+            <p class="care-point">
+              <svg class="care-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.9 12.3l2.9 2.9 5.4-6.1"/></svg>
+              <span>무리 없는 자세·관절 습관부터 차근차근 함께 챙깁니다.</span>
+            </p>
+            <div class="care-ins">
+              <p class="care-src">함께하는 한영운 코치 · 시니어 무릎 운동</p>
+              <a class="btn btn-line care-ins-btn" href="https://youtube.com/shorts/D4XmPi3UO84" target="_blank" rel="noopener noreferrer">@실버인싸 유튜브 보기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="care-card">
+          <div class="care-top">
+            <span class="care-no" aria-hidden="true">3</span>
+            <h3 class="care-name">병원 후 보험 청구 절차 도움</h3>
+          </div>
+          <p class="care-lead">혼자 병원 다녀오신 뒤 서류 준비나 접수 절차가 막막하신 어르신을 곁에서 도와드립니다.</p>
+          <div class="care-foot">
+            <p class="care-point">
+              <svg class="care-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.9 12.3l2.9 2.9 5.4-6.1"/></svg>
+              <span>필요 서류 확인과 청구 접수 절차를 함께 안내해 드립니다.</span>
+            </p>
+            <div class="care-ins">
+              <p class="care-src">함께하는 김광자 보험·병원·생활 안내관</p>
+              <a class="btn btn-line care-ins-btn" href="https://jajaja0714.store/coach.html" target="_blank" rel="noopener noreferrer">보험바로청구 바로가기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></a>
+            </div>
+          </div>
+        </li>
+      </ol>
+
+      <p class="care-fine">※ 보험금 지급 여부와 금액은 보험사 약관에 따라 결정됩니다.</p>
+
+      <div class="care-cta">
+        <p class="care-note">전화 한 통으로 편하게 여쭤보세요 · <b>이영란 건강코치 010-3039-3435</b></p>
+        <div class="care-btns">
+          <a class="btn btn-wine" href="tel:01030393435">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.35 1.79.68 2.64a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.44-1.25a2 2 0 0 1 2.11-.45c.85.33 1.74.56 2.64.68A2 2 0 0 1 22 16.92z"/></svg>
+            전화 상담
+          </a>
+          <a class="btn btn-call" href="sms:01030393435">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+            문자 문의
+          </a>
+          <a class="btn btn-line care-btn-ins" href="https://jajaja0714.store/coach.html" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
+            보험바로청구<span class="sr-only"> (새 창에서 열림)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 돈이 되는 건강한 일상 · 100부작 시리즈 -->
+  <section class="section sec-daily" id="daily100" aria-labelledby="daily100-title">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="d100-eyebrow">50~80대 매일 실천 · 100부작 시리즈</p>
+        <h2 id="daily100-title">돈이 되는 <span class="em">건강한 일상</span></h2>
+        <p class="d100-slogan">“바빠도 가장 비싼 나부터 챙기자!”</p>
+        <p class="sec-sub">아침 기상부터 밤 취침까지 매일 하는 작은 습관의 가치를 생활 눈높이에서 쉽게 풀어 주는 100부작 영상관입니다. 새 영상이 공개될 때마다 이 자리에 차례로 채워집니다.</p>
+      </div>
+
+      <ol class="d100-roadmap" aria-label="100부작 4부 구성">
+        <li class="d100-part">
+          <div class="d100-part-top">
+            <span class="d100-no">1부</span>
+            <span class="d100-ep">EP.001~030</span>
+          </div>
+          <h3 class="d100-part-title">하루 루틴</h3>
+          <p class="d100-part-desc">따뜻한 물 한 잔, 10분 가벼운 운동, 손 마사지 등 매일 반복하는 기본 생활 습관</p>
+        </li>
+        <li class="d100-part">
+          <div class="d100-part-top">
+            <span class="d100-no">2부</span>
+            <span class="d100-ep">EP.031~055</span>
+          </div>
+          <h3 class="d100-part-title">뇌·신경·감각·기도</h3>
+          <p class="d100-part-desc">감각 깨우기, 듣기·쓰기·말하기 3단계, 마음을 다스리는 감사·기도 루틴</p>
+        </li>
+        <li class="d100-part">
+          <div class="d100-part-top">
+            <span class="d100-no">3부</span>
+            <span class="d100-ep">EP.056~085</span>
+          </div>
+          <h3 class="d100-part-title">직업군별 일상</h3>
+          <p class="d100-part-desc">식당·운전·배달·요양·경비·마트·자영업·주부·농사 등 일터 맞춤 관리 팁</p>
+        </li>
+        <li class="d100-part">
+          <div class="d100-part-top">
+            <span class="d100-no">4부</span>
+            <span class="d100-ep">EP.086~100</span>
+          </div>
+          <h3 class="d100-part-title">계절·연령·가족</h3>
+          <p class="d100-part-desc">계절 변화와 연령대, 온 가족이 함께 챙기는 건강 습관 스페셜</p>
+        </li>
+      </ol>
+
+      <div class="d100-total" role="note">
+        <p class="d100-total-kicker">EP.100 · 하루 총합 영수증</p>
+        <p class="d100-total-line">하루 30개 루틴 합계 · 참고용 추정 가치 <strong>60,040원</strong> <span class="d100-total-warn">(실제 수입 아님)</span></p>
+      </div>
+
+      <div class="d100-pilots">
+        <div class="d100-pilots-head">
+          <h3>제작 예정 파일럿 미리보기</h3>
+          <p>제작 예정 · 참고용 추정 가치</p>
+        </div>
+        <ul class="d100-pilot-grid">
+          <li class="d100-pilot">
+            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.001</span><span class="d100-pilot-tag">제작 예정</span></div>
+            <p class="d100-pilot-title">05:50 물 한 잔</p>
+            <p class="d100-pilot-val">1,200원 <small>참고용 추정 가치</small></p>
+          </li>
+          <li class="d100-pilot">
+            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.056</span><span class="d100-pilot-tag">제작 예정</span></div>
+            <p class="d100-pilot-title">식당 이모님 3분 허리 스트레칭</p>
+            <p class="d100-pilot-val">2,100원 <small>참고용 추정 가치</small></p>
+          </li>
+          <li class="d100-pilot">
+            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.061</span><span class="d100-pilot-tag">제작 예정</span></div>
+            <p class="d100-pilot-title">택시기사 첫 손님 전 3분 스트레칭</p>
+            <p class="d100-pilot-val">2,100원 <small>참고용 추정 가치</small></p>
+          </li>
+          <li class="d100-pilot">
+            <div class="d100-pilot-top"><span class="d100-pilot-ep">EP.100</span><span class="d100-pilot-tag">제작 예정</span></div>
+            <p class="d100-pilot-title">하루 총합 영수증 (30개 루틴)</p>
+            <p class="d100-pilot-val">60,040원 <small>참고용 추정 가치</small></p>
+          </li>
+        </ul>
+        <p class="d100-pilot-fine">※ 모든 금액은 참고용 추정 가치이며 실제 수입이 아닙니다.</p>
+      </div>
+
+      <p class="d100-status">※ 100부작 마스터 기획안은 순차 제작·공개 예정이며, 아래 영상은 지금 바로 보실 수 있는 선공개 건강 습관 영상입니다.</p>
+
+      <div class="d100-shorts">
+        <div class="chips-head">
+          <h3>바로 보는 추천 영상</h3>
+        </div>
+        <div class="chips">
+          <a class="chip" href="https://youtube.com/shorts/Prci6JdxvgY" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>2027 한복 새해 인사</a>
+          <a class="chip" href="https://youtube.com/shorts/jY4AZrOfrL0" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>아침 3곳 손가락 루틴</a>
+          <a class="chip" href="https://youtube.com/shorts/4R-L4Ggd1bQ" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>손바닥 투명 장기 30초</a>
+          <a class="chip" href="https://youtube.com/shorts/jYaUDv36lpg" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>과일주스·액상과당 체크</a>
+          <a class="chip" href="https://youtube.com/shorts/0zdMtA_bgMA" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>만성 통증·뇌 회로</a>
+          <a class="chip" href="https://youtube.com/shorts/jRyCxKXj9os" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>실화 6편 · 기억력 0점→금메달</a>
+        </div>
+        <div class="d100-more">
+          <a class="btn btn-line d100-all" href="https://www.youtube.com/channel/UC5fS0SA-ULA2xqHyAzgTVzg" target="_blank" rel="noopener noreferrer">전체 영상 보러 가기 (땃두릅관절연구소) <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></a>
+        </div>
+      </div>
+
+      <div class="d100-fine" role="note" aria-label="참고 안내">
+        <p>※ ‘돈이 되는 일상’의 가치 환산은 생활 습관의 소중함을 이해하기 돕기 위한 참고용 추정 표현이며, 실제 수익이나 의료비를 보장하지 않습니다.</p>
+        <p>※ 본 콘텐츠는 일상 건강 관리 정보이며 의학적 진단·처방을 대신하지 않습니다. 증상이 지속되면 전문의와 상담하세요.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- 고민별 빠른 안내 -->
-  <section class="section" id="concerns" aria-labelledby="concern-title" style="padding-top:8px;">
+  <section class="section" id="concerns" aria-labelledby="concern-title">
     <div class="wrap">
       <div class="sec-head center">
         <h2 id="concern-title">고민별 <span class="em">빠른 안내</span></h2>
@@ -1397,10 +1531,13 @@ button{font:inherit;}
 
       <div class="chips-box">
         <div class="chips-head">
-          <h3>최신 공개 쇼츠 4편</h3>
+          <h3>최신 공개 쇼츠 7편</h3>
           <p>짧게, 1분이면 충분해요.</p>
         </div>
         <div class="chips">
+          <a class="chip" href="https://youtube.com/shorts/Bnf3Q4dx4jI" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>감자 vs 고구마 vs 밥, 혈관에 가장 부담되는 건?</a>
+          <a class="chip" href="https://youtube.com/shorts/YJ6R0z69YQU" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>매일 하는 세수, 세면대 속은?</a>
+          <a class="chip" href="https://youtube.com/shorts/rn1SjIlOtI8" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>2027 붉은 양 코믹 새해 인사</a>
           <a class="chip" href="https://youtube.com/shorts/4R-L4Ggd1bQ" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>손바닥 투명 장기</a>
           <a class="chip" href="https://youtube.com/shorts/jYaUDv36lpg" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>과일주스·액상과당</a>
           <a class="chip" href="https://youtube.com/shorts/0zdMtA_bgMA" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span>만성 통증·뇌 회로</a>
@@ -1434,18 +1571,6 @@ button{font:inherit;}
           <a class="btn btn-wine btn-block yt-btn" href="https://www.youtube.com/@관절만능인" target="_blank" rel="noopener"><span>관절연구소 보러가기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></span></a>
         </article>
 
-        <article class="card yt-card">
-          <div class="yt-top">
-            <svg class="yt-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12 9.6 15.6Z"/></svg>
-            <div class="yt-titles">
-              <p class="yt-handle">@1그램의배신</p>
-              <h3 class="yt-name">1그램의 배신</h3>
-            </div>
-          </div>
-          <p class="yt-desc">웃음으로 배우는 1분 건강 시트콤 쇼츠</p>
-          <a class="btn btn-wine btn-block yt-btn" href="https://www.youtube.com/@1그램의배신" target="_blank" rel="noopener"><span>1그램의 배신 보러가기 <span aria-hidden="true">→</span><span class="sr-only"> (새 창에서 열림)</span></span></a>
-        </article>
-
         <a class="card nl-card" href="https://blog.naver.com/lead880" target="_blank" rel="noopener noreferrer">
           <svg class="nl-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="1" y="1" width="22" height="22" rx="6" fill="#03C75A"/><path fill="#FFFFFF" d="M6.6 17.4V6.6h2.3L15 13.9V6.6h2.4v10.8h-2.3L9 10.1v7.3H6.6Z"/></svg>
           <div class="nl-titles">
@@ -1470,12 +1595,26 @@ button{font:inherit;}
           010-3039-3435
         </a>
         <p class="consult-hours">오전 10:00 ~ 저녁 20:00 (상담 중·부재 시 문자 남겨 주시면 직접 연락드립니다)</p>
+        <div class="calltime" id="calltime">
+          <p class="calltime-title">전화가 어려우신 시간엔 <b>번호 하나로 문자 예약</b></p>
+          <p class="calltime-desc">원하시는 시간대 번호를 누르면 문자앱에 통화 희망 문구가 자동으로 채워집니다. (PC에서는 문구가 복사돼요)</p>
+          <div class="calltime-grid" role="group" aria-label="통화 가능 시간대 문자 예약">
+            <a class="calltime-btn" href="sms:01030393435?body=%5B%EC%9D%B4%EC%98%81%EB%9E%80%20%EC%BD%94%EC%B9%98%EB%8B%98%5D%201%EB%B2%88%20%EC%8B%9C%EA%B0%84%EB%8C%80%20%ED%86%B5%ED%99%94%20%ED%9D%AC%EB%A7%9D%ED%95%A9%EB%8B%88%EB%8B%A4" data-msg="[이영란 코치님] 1번 시간대 통화 희망합니다" aria-label="1번 오전 10~12시 시간대로 문자 예약"><span class="ct-no" aria-hidden="true">1</span><span class="ct-label">오전 10~12시</span></a>
+            <a class="calltime-btn" href="sms:01030393435?body=%5B%EC%9D%B4%EC%98%81%EB%9E%80%20%EC%BD%94%EC%B9%98%EB%8B%98%5D%202%EB%B2%88%20%EC%8B%9C%EA%B0%84%EB%8C%80%20%ED%86%B5%ED%99%94%20%ED%9D%AC%EB%A7%9D%ED%95%A9%EB%8B%88%EB%8B%A4" data-msg="[이영란 코치님] 2번 시간대 통화 희망합니다" aria-label="2번 오후 1~3시 시간대로 문자 예약"><span class="ct-no" aria-hidden="true">2</span><span class="ct-label">오후 1~3시</span></a>
+            <a class="calltime-btn" href="sms:01030393435?body=%5B%EC%9D%B4%EC%98%81%EB%9E%80%20%EC%BD%94%EC%B9%98%EB%8B%98%5D%203%EB%B2%88%20%EC%8B%9C%EA%B0%84%EB%8C%80%20%ED%86%B5%ED%99%94%20%ED%9D%AC%EB%A7%9D%ED%95%A9%EB%8B%88%EB%8B%A4" data-msg="[이영란 코치님] 3번 시간대 통화 희망합니다" aria-label="3번 오후 3~6시 시간대로 문자 예약"><span class="ct-no" aria-hidden="true">3</span><span class="ct-label">오후 3~6시</span></a>
+            <a class="calltime-btn" href="sms:01030393435?body=%5B%EC%9D%B4%EC%98%81%EB%9E%80%20%EC%BD%94%EC%B9%98%EB%8B%98%5D%204%EB%B2%88%20%EC%8B%9C%EA%B0%84%EB%8C%80%20%ED%86%B5%ED%99%94%20%ED%9D%AC%EB%A7%9D%ED%95%A9%EB%8B%88%EB%8B%A4" data-msg="[이영란 코치님] 4번 시간대 통화 희망합니다" aria-label="4번 저녁 6시 이후 시간대로 문자 예약"><span class="ct-no" aria-hidden="true">4</span><span class="ct-label">저녁 6시 이후</span></a>
+          </div>
+        </div>
         <div class="consult-btns">
           <a class="btn btn-white" href="tel:01030393435">
             <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.35 1.79.68 2.64a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.44-1.25a2 2 0 0 1 2.11-.45c.85.33 1.74.56 2.64.68A2 2 0 0 1 22 16.92z"/></svg>
             바로 전화하기
           </a>
           <a class="btn btn-ghost-w" href="sms:01030393435">문자 남기기</a>
+          <button type="button" class="btn btn-ghost-w js-share">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+            가족·지인에게 공유하기
+          </button>
         </div>
         <p class="consult-note">상담 시간 외에 남겨 주신 문자는 확인하는 대로 이영란 코치가 직접 연락드립니다.</p>
       </div>
@@ -1861,6 +2000,60 @@ button{font:inherit;}
       } catch(e){}
     }
     showToast(ok ? "주소를 복사했어요" : "주소를 길게 눌러 복사해 주세요");
+  });
+
+  /* ---------- 가족·지인에게 공유하기 + 통화 가능 시간 문자 예약 ---------- */
+  var SHARE_URL = "https://lead6775-lang.github.io/";
+  var SHARE_TITLE = "땃두릅 엔:오 · 이영란 코치 공식 안내관";
+  var SHARE_TEXT = "땃두릅 엔:오 · 이영란 코치 공식 안내관 — 5일 체험 26,000원부터";
+  var isMobileUA = /Android|iPhone|iPad|iPod|Mobile|SamsungBrowser/i.test(navigator.userAgent);
+
+  function copyPlain(text){
+    var ok = false;
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "0";
+    ta.style.width = "1px";
+    ta.style.height = "1px";
+    ta.style.opacity = "0";
+    ta.style.fontSize = "16px";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    try { ta.setSelectionRange(0, ta.value.length); } catch(e){}
+    try { ok = document.execCommand("copy"); } catch(e){ ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  /* 공유: 휴대폰에서는 공유 시트(Web Share API), PC·미지원 환경에서는 주소 복사 + 안내 */
+  function sharePage(){
+    if (navigator.share){
+      try {
+        var p = navigator.share({ title: SHARE_TITLE, text: SHARE_TEXT, url: SHARE_URL });
+        if (p && p.catch){ p.catch(function(){}); }
+        return;
+      } catch(e){}
+    }
+    var ok = copyPlain(SHARE_URL);
+    showToast(ok ? "주소를 복사했어요 · 카카오톡·문자에 붙여 보내 주세요" : "010-3039-3435로 홈페이지 주소를 요청해 주세요");
+  }
+  Array.prototype.slice.call(document.querySelectorAll(".js-share")).forEach(function(btn){
+    btn.addEventListener("click", sharePage);
+  });
+
+  /* 통화 가능 시간 번호로 문자 예약: 휴대폰은 문자앱에 문구 자동 입력, PC는 문구 복사 + 안내 */
+  Array.prototype.slice.call(document.querySelectorAll(".calltime-btn")).forEach(function(a){
+    a.addEventListener("click", function(ev){
+      if (isMobileUA) return;
+      ev.preventDefault();
+      var msg = a.getAttribute("data-msg") || "";
+      var ok = copyPlain(msg);
+      showToast(ok ? "문자 문구를 복사했어요 · 010-3039-3435로 보내 주세요" : "010-3039-3435로 통화 희망 시간대 문자를 보내 주세요");
+    });
   });
 })();
 </script>
